@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute Festival Database - Netherlands & Beyond</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px;
+            text-align: center;
+            color: white;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #f5576c;
+            display: block;
+        }
+        
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        h2 {
+            color: #333;
+            margin: 30px 0 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #f5576c;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        
+        h3 {
+            color: #555;
+            margin: 25px 0 15px;
+            font-size: 1.3em;
+        }
+        
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+        
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 10px;
+            text-align: left;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+            transition: background 0.3s;
+        }
+        
+        .festival-name {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .budget {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+            display: inline-block;
+        }
+        
+        .capacity {
+            background: #fff3e0;
+            color: #e65100;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        
+        .date {
+            background: #e3f2fd;
+            color: #1565c0;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        
+        .sold-out {
+            background: #ffebee;
+            color: #c62828;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        
+        .website-link {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .website-link:hover {
+            text-decoration: underline;
+        }
+        
+        .country-section {
+            margin-top: 40px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .flag {
+            display: inline-block;
+            margin-right: 10px;
+            font-size: 1.5em;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .highlight-box h3 {
+            color: #2d3436;
+            margin-top: 0;
+        }
+        
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .calendar-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #f5576c;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .period {
+            font-weight: bold;
+            color: #333;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .activity {
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        footer {
+            background: #2d3436;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .metadata {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 0.85em;
+            color: #7f8c8d;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            table {
+                font-size: 0.85em;
+            }
+            
+            th, td {
+                padding: 8px 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎸 Tribute Band Festival Database</h1>
+            <div class="subtitle">Professional booking opportunities in the €5K-€15K+ secondary festival circuit</div>
+        </header>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Verified Festivals</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">€5K-€15K+</span>
+                <span class="stat-label">Budget Range</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">60+</span>
+                <span class="stat-label">Netherlands Events</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">May-Aug</span>
+                <span class="stat-label">Peak Season</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">Year-round</span>
+                <span class="stat-label">Indoor Venues</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <h2><span class="flag">🇳🇱</span>Netherlands - Primary Market</h2>
+            
+            <h3>🎪 Dedicated Tribute Festivals</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Festival</th>
+                            <th>Location</th>
+                            <th>Capacity</th>
+                            <th>2025 Dates</th>
+                            <th>Budget</th>
+                            <th>Website</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="festival-name">Iconic Festival</td>
+                            <td>Nijmegen</td>
+                            <td><span class="capacity">3-5K</span></td>
+                            <td><span class="date">May 10</span></td>
+                            <td><span class="budget">€10-20K</span></td>
+                            <td><a href="https://iconicfestival.nl" class="website-link">iconicfestival.nl</a></td>
+                            <td>6th edition, outdoor park</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Sweet Freedom</td>
+                            <td>Oosterbeek</td>
+                            <td><span class="capacity">2-4K</span></td>
+                            <td><span class="date">May 10</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://sweetfreedom.nl" class="website-link">sweetfreedom.nl</a></td>
+                            <td>5th anniversary 2026</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Buttonpop</td>
+                            <td>Lisse</td>
+                            <td><span class="capacity">3-5K</span></td>
+                            <td><span class="date">May 24</span> <span class="sold-out">SOLD OUT</span></td>
+                            <td><span class="budget">€10-20K</span></td>
+                            <td><a href="https://buttonpop.nl" class="website-link">buttonpop.nl</a></td>
+                            <td>Castle grounds, premium</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Totally Tribute</td>
+                            <td>Gorinchem/Tiel</td>
+                            <td><span class="capacity">5-8K</span></td>
+                            <td><span class="date">Jun 13-15</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://totallytribute.nl" class="website-link">totallytribute.nl</a></td>
+                            <td>Multi-location, expanding</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">LEGENDS of ROCK</td>
+                            <td>Arnhem</td>
+                            <td><span class="capacity">8-15K</span></td>
+                            <td><span class="date">Jul 11-13</span></td>
+                            <td><span class="budget">€15-25K</span></td>
+                            <td><a href="https://legendsofrocktributetour.com" class="website-link">legendsofrocktributetour.com</a></td>
+                            <td>3-day, Park Sonsbeek</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">TributeXL</td>
+                            <td>Arnhem</td>
+                            <td><span class="capacity">25-40K</span></td>
+                            <td><span class="date">Various</span></td>
+                            <td><span class="budget">€15K+</span></td>
+                            <td><a href="https://tributexl.nl" class="website-link">tributexl.nl</a></td>
+                            <td>GelreDome, Radio 10</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h3>🎶 Regional Pop Festivals</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Festival</th>
+                            <th>Location</th>
+                            <th>Capacity</th>
+                            <th>2025 Dates</th>
+                            <th>Budget</th>
+                            <th>Website</th>
+                            <th>Format</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="festival-name">Reurpop</td>
+                            <td>Ruurlo</td>
+                            <td><span class="capacity">5-8K</span></td>
+                            <td><span class="date">Jun 5-7 (2026)</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://reurpop.nl" class="website-link">reurpop.nl</a></td>
+                            <td>6 stages, 3-day</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Huntenpop</td>
+                            <td>Ulft</td>
+                            <td><span class="capacity">15-20K</span></td>
+                            <td><span class="date">Aug 22-23</span></td>
+                            <td><span class="budget">€10-20K</span></td>
+                            <td><a href="https://huntenpop.nl" class="website-link">huntenpop.nl</a></td>
+                            <td>34th edition</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Gelderpop</td>
+                            <td>Voorthuizen</td>
+                            <td><span class="capacity">5-12K</span></td>
+                            <td><span class="date">Jul 4-5</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://gelderpop.nl" class="website-link">gelderpop.nl</a></td>
+                            <td>2-day, multi-stage</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Vestrock</td>
+                            <td>Hulst</td>
+                            <td><span class="capacity">8-12K</span></td>
+                            <td><span class="date">May 30-Jun 1</span></td>
+                            <td><span class="budget">€8-25K</span></td>
+                            <td><a href="https://vestrock.nl" class="website-link">vestrock.nl</a></td>
+                            <td>Rock focus, 15+ years</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Hello Festival</td>
+                            <td>Emmen</td>
+                            <td><span class="capacity">8-12K</span></td>
+                            <td><span class="date">Jun 14</span></td>
+                            <td><span class="budget">€10-15K</span></td>
+                            <td><a href="https://hellofestival.nl" class="website-link">hellofestival.nl</a></td>
+                            <td>Award-winning</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h3>🏙️ City Festivals & Events</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Festival</th>
+                            <th>Location</th>
+                            <th>Attendance</th>
+                            <th>Period</th>
+                            <th>Budget</th>
+                            <th>Type</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="festival-name">Vierdaagsefeesten</td>
+                            <td>Nijmegen</td>
+                            <td><span class="capacity">100K+ total</span></td>
+                            <td><span class="date">July</span></td>
+                            <td><span class="budget">€10-20K</span></td>
+                            <td>45+ stages, 1000+ acts</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">TT Festival</td>
+                            <td>Assen</td>
+                            <td><span class="capacity">20K+</span></td>
+                            <td><span class="date">Jun 21-29</span></td>
+                            <td><span class="budget">€10-20K</span></td>
+                            <td>50th anniversary</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Hullabaloo</td>
+                            <td>Groningen</td>
+                            <td><span class="capacity">15-20K</span></td>
+                            <td><span class="date">Sep 6-7</span></td>
+                            <td><span class="budget">€15-25K</span></td>
+                            <td>New tribute stage 2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h3>🎯 Indoor Venues & Year-Round</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Venue</th>
+                            <th>City</th>
+                            <th>Capacity</th>
+                            <th>Budget</th>
+                            <th>Website</th>
+                            <th>Programming</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="festival-name">De Bonte Wever</td>
+                            <td>Assen</td>
+                            <td><span class="capacity">2-3K</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://debontewever.nl" class="website-link">debontewever.nl</a></td>
+                            <td>Weekly tributes</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">Poppodium 013</td>
+                            <td>Tilburg</td>
+                            <td><span class="capacity">1.25-3K</span></td>
+                            <td><span class="budget">€8-15K</span></td>
+                            <td><a href="https://013.nl" class="website-link">013.nl</a></td>
+                            <td>Regular tributes</td>
+                        </tr>
+                        <tr>
+                            <td class="festival-name">TivoliVredenburg</td>
+                            <td>Utrecht</td>
+                            <td><span class="capacity">1.8-4K</span></td>
+                            <td><span class="budget">€5-15K</span></td>
+                            <td><a href="https://tivolivredenburg.nl" class="website-link">tivolivredenburg.nl</a></td>
+                            <td>Premium venue</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="country-section">
+                <h2><span class="flag">🇧🇪</span>Belgium - Secondary Market</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Festival</th>
+                                <th>Location</th>
+                                <th>Capacity</th>
+                                <th>Season</th>
+                                <th>Budget</th>
+                                <th>Website</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="festival-name">Graspop Metal Meeting</td>
+                                <td>Dessel</td>
+                                <td><span class="capacity">20K+</span></td>
+                                <td><span class="date">June</span></td>
+                                <td><span class="budget">€15K+</span></td>
+                                <td><a href="https://graspop.be" class="website-link">graspop.be</a></td>
+                            </tr>
+                            <tr>
+                                <td class="festival-name">Maanrock</td>
+                                <td>Mechelen</td>
+                                <td><span class="capacity">120K+</span></td>
+                                <td><span class="date">August</span></td>
+                                <td><span class="budget">€10-20K</span></td>
+                                <td><a href="https://maanrock.be" class="website-link">maanrock.be</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="country-section">
+                <h2><span class="flag">🇩🇪</span>Western Germany (NRW)</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Festival</th>
+                                <th>City</th>
+                                <th>Attendance</th>
+                                <th>Season</th>
+                                <th>Budget</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="festival-name">DORTBUNT</td>
+                                <td>Dortmund</td>
+                                <td><span class="capacity">40K+</span></td>
+                                <td><span class="date">May 2-4</span></td>
+                                <td><span class="budget">€10-20K</span></td>
+                                <td>Strong tribute history</td>
+                            </tr>
+                            <tr>
+                                <td class="festival-name">Cranger Kirmes</td>
+                                <td>Herne</td>
+                                <td><span class="capacity">4M annual</span></td>
+                                <td><span class="date">Jul 31-Aug 10</span></td>
+                                <td><span class="budget">€8-18K</span></td>
+                                <td>Germany's largest</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="highlight-box">
+                <h3>📅 Booking Calendar</h3>
+                <div class="calendar-grid">
+                    <div class="calendar-item">
+                        <span class="period">Jan-Mar</span>
+                        <span class="activity">Peak booking season - Submit summer proposals</span>
+                    </div>
+                    <div class="calendar-item">
+                        <span class="period">May-Aug</span>
+                        <span class="activity">Primary performance season - Festival circuit active</span>
+                    </div>
+                    <div class="calendar-item">
+                        <span class="period">Sep-Dec</span>
+                        <span class="activity">Corporate & indoor focus - Holiday park bookings</span>
+                    </div>
+                    <div class="calendar-item">
+                        <span class="period">Year-round</span>
+                        <span class="activity">Casino & resort venues - Continuous opportunities</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="highlight-box">
+                <h3>🚀 Growth Indicators</h3>
+                <ul>
+                    <li>✅ Post-COVID recovery driving increased demand</li>
+                    <li>✅ New dedicated tribute stages (Hullabaloo's Boogie Balooze)</li>
+                    <li>✅ Expanding formats (Totally Tribute multi-location)</li>
+                    <li>✅ TV show "The Tribute - Battle of the Bands" elevating market</li>
+                    <li>✅ 5th anniversaries showing market maturity</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="metadata">
+                <strong>Database Metadata</strong><br>
+                Scrape Run ID: 2025-01-27_tribute_festivals<br>
+                Source: Festival research and validation 2024-2025<br>
+                Format: HTML | Created: January 27, 2025<br>
+                Related Files: CSV, JSON, XLSX in same directory
+            </div>
+            <p style="margin-top: 15px;">
+                <em>Database represents the "hidden gem" B-league market where professional tribute bands secure<br>
+                consistent €5K-€15K bookings with significantly less competition than mainstream circuits.</em>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,435 @@
+{
+  "name": "Festival Social Media Data Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [1],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Weekly Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [250, 300],
+      "notes": "Runs every Monday at 9 AM to update social media metrics"
+    },
+    {
+      "parameters": {
+        "webhook": {
+          "path": "festival-social-update",
+          "method": "POST"
+        }
+      },
+      "id": "webhook-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 450],
+      "notes": "Alternative trigger for manual updates or external systems"
+    },
+    {
+      "parameters": {
+        "filePath": "/Users/willemvandenberg/Development/FestivalScrapeTribute/TributeFestivalDB/v1.0.0_20250127/tribute_festivals_v1.0.0.json",
+        "dataPropertyName": "festivals_data"
+      },
+      "id": "read-database",
+      "name": "Load Festival Database",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [500, 350]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Parse JSON and extract festivals with social media handles\nconst data = JSON.parse($input.item.json.festivals_data);\nconst festivalsToProcess = [];\n\n// Extract all festivals from nested structure\nfor (const country in data.festivals) {\n  for (const category in data.festivals[country]) {\n    for (const festival of data.festivals[country][category]) {\n      if (festival.contact && (festival.contact.facebook || festival.contact.instagram)) {\n        festivalsToProcess.push({\n          id: festival.id,\n          name: festival.name,\n          facebook: festival.contact.facebook,\n          instagram: festival.contact.instagram,\n          website: festival.contact.website,\n          country: country,\n          category: category\n        });\n      }\n    }\n  }\n}\n\n// Return batch of 10 festivals for processing\nconst batchSize = 10;\nconst batchStart = $env.BATCH_NUMBER || 0;\nconst batch = festivalsToProcess.slice(batchStart * batchSize, (batchStart + 1) * batchSize);\n\nreturn {\n  festivals: batch,\n  totalCount: festivalsToProcess.length,\n  batchNumber: batchStart,\n  batchSize: batchSize\n};"
+      },
+      "id": "extract-festivals",
+      "name": "Extract Festivals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [700, 350]
+    },
+    {
+      "parameters": {
+        "url": "={{ $env.APIFY_API_URL || 'http://localhost:3000/api/scrape' }}",
+        "method": "POST",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer {{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "festivals",
+              "value": "={{ $json.festivals }}"
+            },
+            {
+              "name": "platforms",
+              "value": "[\"facebook\", \"instagram\"]"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 300000,
+          "retry": {
+            "maxTries": 3,
+            "waitBetweenTries": 5000
+          }
+        }
+      },
+      "id": "call-scraper",
+      "name": "Call Apify/Scraper Service",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [900, 350],
+      "notes": "Calls external scraping service (Apify or custom)"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Process and validate scraped data\nconst scraped = $input.item.json;\nconst validated = [];\n\nfor (const item of scraped.results || []) {\n  // Validate Facebook data\n  if (item.platform === 'facebook' && item.data) {\n    const fbData = {\n      festival_id: item.festival_id,\n      platform: 'facebook',\n      followers: parseInt(item.data.followers) || 0,\n      page_likes: parseInt(item.data.page_likes) || 0,\n      verified: item.data.verified || false,\n      last_updated: new Date().toISOString(),\n      data_quality: 'high'\n    }agnized;\n    \n    // Data quality checks\n    if (fbData.followers === 0 && fbData.page_likes === 0) {\n      fbData.data_quality = 'low';\n    } else if (fbData.followers < 100) {\n      fbData.data_quality = 'medium';\n    }\n    \n    validated.push(fbData);\n  }\n  \n  // Validate Instagram data\n  if (item.platform === 'instagram' && item.data) {\n    const igData = {\n      festival_id: item.festival_id,\n      platform: 'instagram',\n      followers: parseInt(item.data.followers) || 0,\n      posts_count: parseInt(item.data.posts_count) || 0,\n      engagement_rate: parseFloat(item.data.engagement_rate) || 0,\n      verified: item.data.verified || false,\n      last_updated: new Date().toISOString(),\n      data_quality: 'high'\n    };\n    \n    // Calculate engagement rate if not provided\n    if (!igData.engagement_rate && igData.followers > 0) {\n      const avgLikes = item.data.avg_likes || 0;\n      const avgComments = item.data.avg_comments || 0;\n      igData.engagement_rate = ((avgLikes + avgComments) / igData.followers * 100).toFixed(2);\n    }\n    \n    validated.push(igData);\n  }\n}\n\nreturn {\n  validated_data: validated,\n  total_processed: validated.length,\n  timestamp: new Date().toISOString()\n};"
+      },
+      "id": "validate-data",
+      "name": "Validate Social Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 350]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.data_quality }}",
+              "operation": "equals",
+              "value2": "low"
+            }
+          ]
+        }
+      },
+      "id": "quality-check",
+      "name": "Data Quality Check",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1300, 350]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "collection": "festival_social_metrics",
+        "updateKey": "festival_id",
+        "options": {
+          "upsert": true
+        },
+        "fields": {
+          "values": [
+            {
+              "name": "festival_id",
+              "value": "={{ $json.festival_id }}"
+            },
+            {
+              "name": "platform",
+              "value": "={{ $json.platform }}"
+            },
+            {
+              "name": "followers",
+              "value": "={{ $json.followers }}"
+            },
+            {
+              "name": "verified",
+              "value": "={{ $json.verified }}"
+            },
+            {
+              "name": "last_updated",
+              "value": "={{ $json.last_updated }}"
+            },
+            {
+              "name": "data_quality",
+              "value": "={{ $json.data_quality }}"
+            }
+          ]
+        }
+      },
+      "id": "update-database",
+      "name": "Update Database",
+      "type": "n8n-nodes-base.mongoDb",
+      "typeVersion": 1,
+      "position": [1500, 250],
+      "notes": "Updates MongoDB with social metrics"
+    },
+    {
+      "parameters": {
+        "operation": "insert",
+        "collection": "data_quality_issues",
+        "fields": {
+          "values": [
+            {
+              "name": "festival_id",
+              "value": "={{ $json.festival_id }}"
+            },
+            {
+              "name": "issue_type",
+              "value": "low_quality_data"
+            },
+            {
+              "name": "details",
+              "value": "={{ $json }}"
+            },
+            {
+              "name": "timestamp",
+              "value": "={{ new Date().toISOString() }}"
+            }
+          ]
+        }
+      },
+      "id": "log-issues",
+      "name": "Log Data Issues",
+      "type": "n8n-nodes-base.mongoDb",
+      "typeVersion": 1,
+      "position": [1500, 450],
+      "notes": "Logs issues for manual review"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Generate summary report\nconst allItems = $input.all();\nconst report = {\n  run_date: new Date().toISOString(),\n  total_festivals_processed: 0,\n  successful_updates: 0,\n  failed_updates: 0,\n  platforms: {\n    facebook: { success: 0, failed: 0 },\n    instagram: { success: 0, failed: 0 }\n  },\n  data_quality: {\n    high: 0,\n    medium: 0,\n    low: 0\n  },\n  top_festivals: []\n};\n\n// Process all items\nfor (const item of allItems) {\n  const data = item.json.validated_data || [];\n  \n  for (const metric of data) {\n    report.total_festivals_processed++;\n    \n    if (metric.data_quality === 'high' || metric.data_quality === 'medium') {\n      report.successful_updates++;\n      report.platforms[metric.platform].success++;\n    } else {\n      report.failed_updates++;\n      report.platforms[metric.platform].failed++;\n    }\n    \n    report.data_quality[metric.data_quality]++;\n    \n    // Track top festivals by followers\n    if (metric.followers > 10000) {\n      report.top_festivals.push({\n        festival_id: metric.festival_id,\n        platform: metric.platform,\n        followers: metric.followers\n      });\n    }\n  }\n}\n\n// Sort top festivals\nreport.top_festivals.sort((a, b) => b.followers - a.followers);\nreport.top_festivals = report.top_festivals.slice(0, 10);\n\nreturn report;"
+      },
+      "id": "generate-report",
+      "name": "Generate Report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1700, 350]
+    },
+    {
+      "parameters": {
+        "channel": "#festival-updates",
+        "text": "=## Festival Social Media Update Report\\n\\n**Date:** {{ $json.run_date }}\\n\\n**Summary:**\\n- Total Processed: {{ $json.total_festivals_processed }}\\n- Successful: {{ $json.successful_updates }}\\n- Failed: {{ $json.failed_updates }}\\n\\n**Platform Results:**\\n- Facebook: {{ $json.platforms.facebook.success }} success, {{ $json.platforms.facebook.failed }} failed\\n- Instagram: {{ $json.platforms.instagram.success }} success, {{ $json.platforms.instagram.failed }} failed\\n\\n**Data Quality:**\\n- High: {{ $json.data_quality.high }}\\n- Medium: {{ $json.data_quality.medium }}\\n- Low: {{ $json.data_quality.low }}\\n\\n**Top Festivals:** {{ $json.top_festivals.length }} festivals with 10k+ followers",
+        "attachments": [],
+        "otherOptions": {}
+      },
+      "id": "slack-notification",
+      "name": "Send Slack Report",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2,
+      "position": [1900, 250],
+      "notes": "Sends summary to Slack"
+    },
+    {
+      "parameters": {
+        "toEmail": "={{ $env.ADMIN_EMAIL }}",
+        "subject": "Festival Social Media Scraping Report - {{ $now.format('yyyy-MM-dd') }}",
+        "text": "=Festival Social Media Update Complete\\n\\nProcessed: {{ $json.total_festivals_processed }} festivals\\nSuccessful: {{ $json.successful_updates }}\\nFailed: {{ $json.failed_updates }}\\n\\nPlease check the dashboard for detailed results.",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "email-report",
+      "name": "Email Admin",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2,
+      "position": [1900, 450],
+      "notes": "Sends email report to admin"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.failed_updates }}",
+              "operation": "larger",
+              "value2": 5
+            }
+          ]
+        }
+      },
+      "id": "error-threshold",
+      "name": "Error Threshold Check",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1700, 550]
+    },
+    {
+      "parameters": {
+        "message": "=⚠️ High Error Rate Detected\\n\\nMore than 5 festivals failed to update.\\nFailed: {{ $json.failed_updates }}\\n\\nPossible issues:\\n- API rate limiting\\n- Changed social media pages\\n- Scraper service down\\n\\nPlease investigate immediately.",
+        "additionalFields": {
+          "priority": 1
+        }
+      },
+      "id": "alert-admin",
+      "name": "Critical Alert",
+      "type": "n8n-nodes-base.pushover",
+      "typeVersion": 1,
+      "position": [1900, 650],
+      "notes": "Sends push notification for critical issues"
+    }
+  ],
+  "connections": {
+    "schedule-trigger": {
+      "main": [
+        [
+          {
+            "node": "read-database",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "webhook-trigger": {
+      "main": [
+        [
+          {
+            "node": "read-database",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "read-database": {
+      "main": [
+        [
+          {
+            "node": "extract-festivals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "extract-festivals": {
+      "main": [
+        [
+          {
+            "node": "call-scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "call-scraper": {
+      "main": [
+        [
+          {
+            "node": "validate-data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "validate-data": {
+      "main": [
+        [
+          {
+            "node": "quality-check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "quality-check": {
+      "main": [
+        [
+          {
+            "node": "update-database",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "log-issues",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "update-database": {
+      "main": [
+        [
+          {
+            "node": "generate-report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "log-issues": {
+      "main": [
+        [
+          {
+            "node": "generate-report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "generate-report": {
+      "main": [
+        [
+          {
+            "node": "slack-notification",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "email-report",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "error-threshold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "error-threshold": {
+      "main": [
+        [
+          {
+            "node": "alert-admin",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [
+    {
+      "name": "social-media",
+      "createdAt": "2025-01-27T12:00:00.000Z"
+    },
+    {
+      "name": "festivals",
+      "createdAt": "2025-01-27T12:00:00.000Z"
+    }
+  ],
+  "notes": "This workflow orchestrates social media data collection for festival database. It coordinates with external scraping services (Apify or custom) and handles data validation, storage, and reporting."
+}

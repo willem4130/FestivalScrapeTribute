@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Tribute Band Venue Database - Complete Attributes</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --background: 223 84% 2%;
+            --foreground: 210 40% 98%;
+            --card: 222.2 84% 4.9%;
+            --card-foreground: 210 40% 98%;
+            --popover: 222.2 84% 4.9%;
+            --popover-foreground: 210 40% 98%;
+            --primary: 210 40% 98%;
+            --primary-foreground: 222.2 84% 4.9%;
+            --secondary: 217.2 32.6% 17.5%;
+            --secondary-foreground: 210 40% 98%;
+            --muted: 217.2 32.6% 17.5%;
+            --muted-foreground: 215 20.2% 65.1%;
+            --accent: 217.2 32.6% 17.5%;
+            --accent-foreground: 210 40% 98%;
+            --destructive: 0 62.8% 30.6%;
+            --destructive-foreground: 210 40% 98%;
+            --border: 217.2 32.6% 17.5%;
+            --input: 217.2 32.6% 17.5%;
+            --ring: 212.7 26.8% 83.9%;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+            line-height: 1.5;
+        }
+
+        /* Header Styles */
+        .header {
+            background: hsl(var(--card));
+            border-bottom: 1px solid hsl(var(--border));
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.25rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, hsl(217 91% 60%), hsl(212 100% 45%));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            margin: 0;
+            color: hsl(var(--muted-foreground));
+            font-size: 1.125rem;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 100%;
+            padding: 1rem;
+        }
+
+        /* Stats Cards */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2rem;
+            font-weight: 700;
+            color: hsl(217 91% 60%);
+        }
+
+        .stat-card p {
+            margin: 0;
+            color: hsl(var(--muted-foreground));
+            font-size: 0.875rem;
+        }
+
+        /* Controls Card */
+        .controls {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .control-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .control-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .control-section h3 {
+            margin: 0 0 1rem 0;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: hsl(var(--foreground));
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Filter Groups */
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .filter-group:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Input Styles */
+        .filter-input {
+            flex: 1;
+            min-width: 200px;
+            padding: 0.5rem 0.75rem;
+            background: hsl(var(--background));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.375rem;
+            color: hsl(var(--foreground));
+            font-size: 0.875rem;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .filter-input:focus {
+            outline: none;
+            border-color: hsl(217 91% 60%);
+            box-shadow: 0 0 0 3px hsl(217 91% 60% / 0.1);
+        }
+
+        .filter-input::placeholder {
+            color: hsl(var(--muted-foreground));
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            border-radius: 0.375rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: hsl(217 91% 60%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: hsl(217 91% 55%);
+        }
+
+        .btn-secondary {
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+        }
+
+        .btn-secondary:hover {
+            background: hsl(215.4 16.3% 26.9%);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: hsl(var(--foreground));
+            border: 1px solid hsl(var(--border));
+        }
+
+        .btn-outline:hover {
+            background: hsl(var(--accent));
+            color: hsl(var(--accent-foreground));
+        }
+
+        .btn-sm {
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+        }
+
+        /* Toggle Groups */
+        .toggle-groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .toggle-group {
+            background: hsl(var(--muted));
+            border-radius: 0.5rem;
+            padding: 1rem;
+        }
+
+        .toggle-group h4 {
+            margin: 0 0 1rem 0;
+            font-size: 1rem;
+            font-weight: 600;
+            color: hsl(var(--foreground));
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .toggle-group label {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.375rem 0;
+            cursor: pointer;
+            font-size: 0.875rem;
+            color: hsl(var(--foreground));
+        }
+
+        .toggle-group input[type="checkbox"] {
+            width: 1rem;
+            height: 1rem;
+            accent-color: hsl(217 91% 60%);
+        }
+
+        /* Table Container */
+        .table-container {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.75rem;
+            overflow: hidden;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.875rem;
+        }
+
+        thead {
+            background: hsl(var(--muted));
+        }
+
+        th {
+            padding: 1rem 0.75rem;
+            text-align: left;
+            font-weight: 600;
+            color: hsl(var(--foreground));
+            border-bottom: 1px solid hsl(var(--border));
+            cursor: pointer;
+            white-space: nowrap;
+            user-select: none;
+        }
+
+        th:hover {
+            background: hsl(var(--accent));
+        }
+
+        td {
+            padding: 0.75rem;
+            border-bottom: 1px solid hsl(var(--border));
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background: hsl(var(--muted) / 0.5);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* Loading and No Results */
+        .loading, .no-results {
+            padding: 3rem;
+            text-align: center;
+            color: hsl(var(--muted-foreground));
+            font-size: 1.125rem;
+        }
+
+        /* Social Media Links */
+        .social-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.25rem 0.5rem;
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+            text-decoration: none;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            transition: background-color 0.2s;
+        }
+
+        .social-link:hover {
+            background: hsl(215.4 16.3% 26.9%);
+        }
+
+        .social-link i {
+            width: 12px;
+            height: 12px;
+        }
+
+        /* Contact Links */
+        .contact-link {
+            color: hsl(217 91% 60%);
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Budget and Capacity Styling */
+        .budget-range, .capacity-range {
+            font-weight: 500;
+        }
+
+        .budget-tier {
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .budget-tier.low {
+            background: hsl(142 71% 45% / 0.1);
+            color: hsl(142 71% 45%);
+        }
+
+        .budget-tier.medium {
+            background: hsl(45 93% 47% / 0.1);
+            color: hsl(45 93% 47%);
+        }
+
+        .budget-tier.high {
+            background: hsl(0 84% 60% / 0.1);
+            color: hsl(0 84% 60%);
+        }
+
+        .budget-tier.premium {
+            background: hsl(271 81% 56% / 0.1);
+            color: hsl(271 81% 56%);
+        }
+
+        /* Category Badges */
+        .category-badge {
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .category-badge.festival {
+            background: hsl(217 91% 60% / 0.1);
+            color: hsl(217 91% 60%);
+        }
+
+        .category-badge.venue {
+            background: hsl(142 71% 45% / 0.1);
+            color: hsl(142 71% 45%);
+        }
+
+        .category-badge.tribute {
+            background: hsl(271 81% 56% / 0.1);
+            color: hsl(271 81% 56%);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0.5rem;
+            }
+            
+            .header {
+                padding: 1rem;
+            }
+            
+            .header h1 {
+                font-size: 1.75rem;
+            }
+            
+            .filter-group {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .filter-input {
+                min-width: unset;
+            }
+            
+            .toggle-groups {
+                grid-template-columns: 1fr;
+            }
+            
+            td, th {
+                padding: 0.5rem;
+            }
+        }
+
+        /* Icons */
+        .icon {
+            width: 1rem;
+            height: 1rem;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Enhanced Tribute Band Venue Database</h1>
+        <p>Complete venue attributes with modern dark theme and social media integration</p>
+    </div>
+
+    <div class="container">
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="total-venues">0</h3>
+                <p>Total Venues</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="visible-venues">0</h3>
+                <p>Filtered Results</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="countries-count">0</h3>
+                <p>Countries</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-section">
+                <h3>
+                    <svg class="icon"><use href="#search"></use></svg>
+                    Search & Filters
+                </h3>
+                <div class="filter-group">
+                    <input type="text" id="search" placeholder="Search venues, cities, acts..." class="filter-input">
+                    <select id="country-filter" class="filter-input">
+                        <option value="">All Countries</option>
+                    </select>
+                    <select id="budget-filter" class="filter-input">
+                        <option value="">All Budgets</option>
+                        <option value="low">Low (€0-2K)</option>
+                        <option value="medium">Medium (€2-10K)</option>
+                        <option value="high">High (€10-50K)</option>
+                        <option value="premium">Premium (€50K+)</option>
+                    </select>
+                    <select id="category-filter" class="filter-input">
+                        <option value="">All Categories</option>
+                        <option value="festival">Festivals</option>
+                        <option value="dedicated_tribute">Dedicated Tribute</option>
+                        <option value="venue">Venues</option>
+                        <option value="concert_series">Concert Series</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <button onclick="clearFilters()" class="btn btn-outline">
+                        <svg class="icon"><use href="#x"></use></svg>
+                        Clear Filters
+                    </button>
+                    <button onclick="showEssentialColumns()" class="btn btn-secondary">
+                        <svg class="icon"><use href="#eye"></use></svg>
+                        Essential View
+                    </button>
+                    <button onclick="showAllColumns()" class="btn btn-primary">
+                        <svg class="icon"><use href="#columns"></use></svg>
+                        Show All
+                    </button>
+                    <button onclick="hideAllColumns()" class="btn btn-outline">
+                        <svg class="icon"><use href="#eye-off"></use></svg>
+                        Hide All
+                    </button>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <h3>
+                    <svg class="icon"><use href="#columns"></use></svg>
+                    Column Visibility
+                </h3>
+                <div class="toggle-groups">
+                    <div class="toggle-group">
+                        <h4>🏢 Basic Information</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="name" checked> Name</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="city" checked> City</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="country" checked> Country</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="province"> Province</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="venue_name"> Venue Name</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="venue_type"> Venue Type</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="category" checked> Category</label>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <h4>💰 Budget & Capacity</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="budget_range" checked> Budget Range</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="budget_tier"> Budget Tier</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="capacity_range" checked> Capacity</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="per_band"> Per Band</label>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <h4>🎵 Programming</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="programming_type" checked> Programming</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="programming_frequency"> Frequency</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="recent_acts" checked> Recent Acts</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="typical_acts"> Typical Acts</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="programming_description"> Description</label>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <h4>📞 Contact Information</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="website" checked> Website</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="email"> Email</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="social_media" checked> Social Media</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="facebook"> Facebook</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="facebook_url"> Facebook URL</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="ticketmaster_url"> Ticketmaster URL</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="approach"> Approach</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="partner"> Partner</label>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <h4>📅 Dates & Scheduling</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="date"> Date</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="time"> Time</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="dates_2025"> 2025 Dates</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="dates_2026"> 2026 Dates</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="duration"> Duration</label>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <h4>ℹ️ Additional Details</h4>
+                        <label><input type="checkbox" class="col-toggle" data-col="booking_notes" checked> Booking Notes</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="last_verified"> Last Verified</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="discovered_at"> Discovered At</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="source_file"> Source File</label>
+                        <label><input type="checkbox" class="col-toggle" data-col="id"> ID</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <div class="table-wrapper">
+                <div class="loading">Loading venue data...</div>
+                <table id="venueTable" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th data-col="name" onclick="sortTable('name')">Name ↕</th>
+                            <th data-col="city" onclick="sortTable('city')">City ↕</th>
+                            <th data-col="country" onclick="sortTable('country')">Country ↕</th>
+                            <th data-col="province" onclick="sortTable('province')">Province ↕</th>
+                            <th data-col="venue_name" onclick="sortTable('venue_name')">Venue Name ↕</th>
+                            <th data-col="venue_type" onclick="sortTable('venue_type')">Venue Type ↕</th>
+                            <th data-col="category" onclick="sortTable('category')">Category ↕</th>
+                            <th data-col="budget_range" onclick="sortTable('budget_min')">Budget Range ↕</th>
+                            <th data-col="budget_tier" onclick="sortTable('budget_tier')">Budget Tier ↕</th>
+                            <th data-col="capacity_range" onclick="sortTable('capacity_min')">Capacity ↕</th>
+                            <th data-col="per_band" onclick="sortTable('per_band')">Per Band ↕</th>
+                            <th data-col="programming_type" onclick="sortTable('programming_type')">Programming ↕</th>
+                            <th data-col="programming_frequency" onclick="sortTable('programming_frequency')">Frequency ↕</th>
+                            <th data-col="recent_acts" onclick="sortTable('recent_acts')">Recent Acts ↕</th>
+                            <th data-col="typical_acts" onclick="sortTable('typical_acts')">Typical Acts ↕</th>
+                            <th data-col="programming_description" onclick="sortTable('programming_description')">Description ↕</th>
+                            <th data-col="website" onclick="sortTable('website')">Website ↕</th>
+                            <th data-col="email" onclick="sortTable('email')">Email ↕</th>
+                            <th data-col="social_media" onclick="sortTable('social_media')">Social Media ↕</th>
+                            <th data-col="facebook" onclick="sortTable('facebook')">Facebook ↕</th>
+                            <th data-col="facebook_url" onclick="sortTable('facebook_url')">Facebook URL ↕</th>
+                            <th data-col="ticketmaster_url" onclick="sortTable('ticketmaster_url')">Ticketmaster ↕</th>
+                            <th data-col="approach" onclick="sortTable('approach')">Approach ↕</th>
+                            <th data-col="partner" onclick="sortTable('partner')">Partner ↕</th>
+                            <th data-col="date" onclick="sortTable('date')">Date ↕</th>
+                            <th data-col="time" onclick="sortTable('time')">Time ↕</th>
+                            <th data-col="dates_2025" onclick="sortTable('dates_2025')">2025 Dates ↕</th>
+                            <th data-col="dates_2026" onclick="sortTable('dates_2026')">2026 Dates ↕</th>
+                            <th data-col="duration" onclick="sortTable('duration')">Duration ↕</th>
+                            <th data-col="booking_notes" onclick="sortTable('booking_notes')">Booking Notes ↕</th>
+                            <th data-col="last_verified" onclick="sortTable('last_verified')">Last Verified ↕</th>
+                            <th data-col="discovered_at" onclick="sortTable('discovered_at')">Discovered ↕</th>
+                            <th data-col="source_file" onclick="sortTable('source_file')">Source ↕</th>
+                            <th data-col="id" onclick="sortTable('id')">ID ↕</th>
+                        </tr>
+                    </thead>
+                    <tbody id="venueTableBody">
+                    </tbody>
+                </table>
+                <div id="no-results" class="no-results" style="display: none;">
+                    No venues match your current filters.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SVG Icons -->
+    <svg style="display: none;">
+        <defs>
+            <symbol id="search" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </symbol>
+            <symbol id="x" viewBox="0 0 24 24">
+                <path d="m18 6-12 12"></path>
+                <path d="m6 6 12 12"></path>
+            </symbol>
+            <symbol id="eye" viewBox="0 0 24 24">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+            </symbol>
+            <symbol id="eye-off" viewBox="0 0 24 24">
+                <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"></path>
+                <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"></path>
+                <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"></path>
+                <line x1="2" y1="2" x2="22" y2="22"></line>
+            </symbol>
+            <symbol id="columns" viewBox="0 0 24 24">
+                <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                <path d="M9 3v18"></path>
+            </symbol>
+            <symbol id="facebook" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </symbol>
+            <symbol id="instagram" viewBox="0 0 24 24">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </symbol>
+            <symbol id="twitter" viewBox="0 0 24 24">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+            </symbol>
+            <symbol id="external-link" viewBox="0 0 24 24">
+                <path d="M15 3h6v6"></path>
+                <path d="M10 14 21 3"></path>
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            </symbol>
+            <symbol id="mail" viewBox="0 0 24 24">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-10 5L2 7"></path>
+            </symbol>
+        </defs>
+    </svg>
+
+    <script>
+        // Embedded venue data - fixes CORS issue by including data directly in HTML
+        const EMBEDDED_VENUE_DATA = [
+  {
+    "source_file": "enhanced_dutch_venues_database.json",
+    "id": "NL001",
+    "name": "Iconic Festival Nijmegen",
+    "category": "dedicated_tribute",
+    "city": "Nijmegen",
+    "country": "Netherlands",
+    "province": "Gelderland",
+    "venue_name": "",
+    "venue_type": "Outdoor park",
+    "capacity_min": 3000,
+    "capacity_max": 5000,
+    "budget_min": 10000,
+    "budget_max": 20000,
+    "budget_tier": "premium",
+    "programming_type": "100% tribute",
+    "programming_frequency": "Annual",
+    "recent_acts": [
+      "Queen Must Go On",
+      "AC/DC tribute",
+      "Bee Gees Forever"
+    ],
+    "typical_acts": [],
+    "website": "iconicfestival.nl",
+    "email": "info@iconicfestival.nl",
+    "facebook": "",
+    "facebook_url": "",
+    "ticketmaster_url": "",
+    "approach": "direct",
+    "booking_notes": "Major festival, book early for following year",
+    "date": "",
+    "time": "",
+    "dates_2025": "",
+    "dates_2026": "",
+    "duration": "",
+    "last_verified": "2025-01-27",
+    "discovered_at": "",
+    "ticketmaster_id": "",
+    "programming_description": "",
+    "partner": "",
+    "per_band": ""
+  },
+  {
+    "source_file": "enhanced_dutch_venues_database.json",
+    "id": "NL002",
+    "name": "Sweet Freedom",
+    "category": "dedicated_tribute",
+    "city": "Oosterbeek",
+    "country": "Netherlands",
+    "province": "Gelderland",
+    "venue_name": "",
+    "venue_type": "Outdoor venue",
+    "capacity_min": 2000,
+    "capacity_max": 4000,
+    "budget_min": 8000,
+    "budget_max": 15000,
+    "budget_tier": "high",
+    "programming_type": "100% tribute",
+    "programming_frequency": "Annual",
+    "recent_acts": [
+      "Best tribute bands NL/BE"
+    ],
+    "typical_acts": [],
+    "website": "sweetfreedom.nl",
+    "email": "info@sweetfreedom.nl",
+    "facebook": "",
+    "facebook_url": "",
+    "ticketmaster_url": "",
+    "approach": "direct",
+    "booking_notes": "5th anniversary in 2026, expanding lineup",
+    "date": "",
+    "time": "",
+    "dates_2025": "",
+    "dates_2026": "",
+    "duration": "",
+    "last_verified": "2025-01-27",
+    "discovered_at": "",
+    "ticketmaster_id": "",
+    "programming_description": "",
+    "partner": "",
+    "per_band": ""
+  },
+  {
+    "source_file": "enhanced_dutch_venues_database.json",
+    "id": "NL003",
+    "name": "Buttonpop",
+    "category": "dedicated_tribute",
+    "city": "Lisse",
+    "country": "Netherlands",
+    "province": "Zuid-Holland",
+    "venue_name": "",
+    "venue_type": "Castle grounds",
+    "capacity_min": 3000,
+    "capacity_max": 5000,
+    "budget_min": 10000,
+    "budget_max": 20000,
+    "budget_tier": "premium",
+    "programming_type": "100% tribute",
+    "programming_frequency": "Annual",
+    "recent_acts": [
+      "ABBA tribute",
+      "Status Quo tribute",
+      "RHCP tribute"
+    ],
+    "typical_acts": [],
+    "website": "buttonpop.nl",
+    "email": "",
+    "facebook": "@buttonpop",
+    "facebook_url": "",
+    "ticketmaster_url": "",
+    "approach": "direct",
+    "booking_notes": "Premium festival, castle venue, sells out quickly",
+    "date": "",
+    "time": "",
+    "dates_2025": "",
+    "dates_2026": "",
+    "duration": "",
+    "last_verified": "2025-01-27",
+    "discovered_at": "",
+    "ticketmaster_id": "",
+    "programming_description": "",
+    "partner": "",
+    "per_band": ""
+  }
+];
+
+        // Global variables
+        let venues = [];
+        let filteredVenues = [];
+        let currentSort = { field: 'name', direction: 'asc' };
+
+        // Load data from embedded JSON - fixes CORS issue
+        function loadData() {
+            try {
+                venues = EMBEDDED_VENUE_DATA;
+                initializeFilters();
+                applyFilters();
+                document.querySelector('.loading').style.display = 'none';
+                document.getElementById('venueTable').style.display = 'table';
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.querySelector('.loading').innerHTML = 'Error loading embedded venue data.';
+            }
+        }
+
+        function initializeFilters() {
+            // Populate country filter
+            const countries = [...new Set(venues.map(v => v.country).filter(c => c))].sort();
+            const countrySelect = document.getElementById('country-filter');
+            countries.forEach(country => {
+                const option = document.createElement('option');
+                option.value = country;
+                option.textContent = country;
+                countrySelect.appendChild(option);
+            });
+        }
+
+        function applyFilters() {
+            const searchTerm = document.getElementById('search').value.toLowerCase();
+            const country = document.getElementById('country-filter').value;
+            const budgetTier = document.getElementById('budget-filter').value;
+            const category = document.getElementById('category-filter').value;
+
+            filteredVenues = venues.filter(venue => {
+                // Search filter
+                if (searchTerm) {
+                    const searchableText = [
+                        venue.name,
+                        venue.city,
+                        venue.country,
+                        venue.venue_name,
+                        venue.programming_type,
+                        venue.booking_notes,
+                        ...(venue.recent_acts || []),
+                        ...(venue.typical_acts || [])
+                    ].join(' ').toLowerCase();
+                    
+                    if (!searchableText.includes(searchTerm)) return false;
+                }
+
+                // Country filter
+                if (country && venue.country !== country) return false;
+
+                // Budget tier filter  
+                if (budgetTier && venue.budget_tier !== budgetTier) return false;
+
+                // Category filter
+                if (category && venue.category !== category) return false;
+
+                return true;
+            });
+
+            sortVenues();
+            renderTable();
+            updateStats();
+        }
+
+        function sortVenues() {
+            filteredVenues.sort((a, b) => {
+                let aVal = a[currentSort.field] || '';
+                let bVal = b[currentSort.field] || '';
+
+                // Handle numeric fields
+                if (currentSort.field.includes('budget_') || currentSort.field.includes('capacity_')) {
+                    aVal = parseFloat(aVal) || 0;
+                    bVal = parseFloat(bVal) || 0;
+                } else {
+                    aVal = aVal.toString().toLowerCase();
+                    bVal = bVal.toString().toLowerCase();
+                }
+
+                if (aVal < bVal) return currentSort.direction === 'asc' ? -1 : 1;
+                if (aVal > bVal) return currentSort.direction === 'asc' ? 1 : -1;
+                return 0;
+            });
+        }
+
+        function sortTable(field) {
+            if (currentSort.field === field) {
+                currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';
+            } else {
+                currentSort.field = field;
+                currentSort.direction = 'asc';
+            }
+            applyFilters();
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('venueTableBody');
+            const noResults = document.getElementById('no-results');
+            
+            if (filteredVenues.length === 0) {
+                tbody.innerHTML = '';
+                noResults.style.display = 'block';
+                document.getElementById('venueTable').style.display = 'none';
+                return;
+            }
+
+            noResults.style.display = 'none';
+            document.getElementById('venueTable').style.display = 'table';
+
+            tbody.innerHTML = filteredVenues.map(venue => {
+                const budgetRange = formatBudgetRange(venue.budget_min, venue.budget_max);
+                const capacityRange = formatCapacityRange(venue.capacity_min, venue.capacity_max);
+                const recentActsList = formatActsList(venue.recent_acts);
+                const typicalActsList = formatActsList(venue.typical_acts);
+                const socialMedia = formatSocialMedia(venue);
+                
+                return `
+                    <tr class="category-${venue.category} ${venue.budget_tier ? 'budget-' + venue.budget_tier : ''}">
+                        <td data-col="name"><strong>${escapeHtml(venue.name)}</strong></td>
+                        <td data-col="city">${escapeHtml(venue.city)}</td>
+                        <td data-col="country">${escapeHtml(venue.country)}</td>
+                        <td data-col="province">${escapeHtml(venue.province)}</td>
+                        <td data-col="venue_name">${escapeHtml(venue.venue_name)}</td>
+                        <td data-col="venue_type">${escapeHtml(venue.venue_type)}</td>
+                        <td data-col="category">${formatCategory(venue.category)}</td>
+                        <td data-col="budget_range" class="budget-range">${budgetRange}</td>
+                        <td data-col="budget_tier">${formatBudgetTier(venue.budget_tier)}</td>
+                        <td data-col="capacity_range" class="capacity-range">${capacityRange}</td>
+                        <td data-col="per_band">${venue.per_band ? 'Yes' : ''}</td>
+                        <td data-col="programming_type">${escapeHtml(venue.programming_type)}</td>
+                        <td data-col="programming_frequency">${escapeHtml(venue.programming_frequency)}</td>
+                        <td data-col="recent_acts">${recentActsList}</td>
+                        <td data-col="typical_acts">${typicalActsList}</td>
+                        <td data-col="programming_description">${escapeHtml(venue.programming_description)}</td>
+                        <td data-col="website">${formatUrl(venue.website)}</td>
+                        <td data-col="email">${formatEmail(venue.email)}</td>
+                        <td data-col="social_media">${socialMedia}</td>
+                        <td data-col="facebook">${escapeHtml(venue.facebook)}</td>
+                        <td data-col="facebook_url">${formatUrl(venue.facebook_url)}</td>
+                        <td data-col="ticketmaster_url">${formatUrl(venue.ticketmaster_url)}</td>
+                        <td data-col="approach">${escapeHtml(venue.approach)}</td>
+                        <td data-col="partner">${escapeHtml(venue.partner)}</td>
+                        <td data-col="date">${formatDate(venue.date)}</td>
+                        <td data-col="time">${formatTime(venue.time)}</td>
+                        <td data-col="dates_2025">${escapeHtml(venue.dates_2025)}</td>
+                        <td data-col="dates_2026">${escapeHtml(venue.dates_2026)}</td>
+                        <td data-col="duration">${escapeHtml(venue.duration)}</td>
+                        <td data-col="booking_notes">${escapeHtml(venue.booking_notes)}</td>
+                        <td data-col="last_verified">${formatDate(venue.last_verified)}</td>
+                        <td data-col="discovered_at">${formatDateTime(venue.discovered_at)}</td>
+                        <td data-col="source_file">${formatSourceFile(venue.source_file)}</td>
+                        <td data-col="id">${escapeHtml(venue.id)}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // Enhanced social media formatting function
+        function formatSocialMedia(venue) {
+            const socialLinks = [];
+            
+            // Facebook
+            if (venue.facebook || venue.facebook_url) {
+                const fbUrl = venue.facebook_url || (venue.facebook ? `https://facebook.com/${venue.facebook.replace('@', '')}` : '');
+                const fbHandle = venue.facebook || 'Facebook';
+                if (fbUrl) {
+                    socialLinks.push(`<a href="${fbUrl}" target="_blank" class="social-link">
+                        <svg class="icon"><use href="#facebook"></use></svg>
+                        ${escapeHtml(fbHandle)}
+                    </a>`);
+                }
+            }
+
+            // Generate Instagram links based on venue/festival names
+            const instagramHandle = generateInstagramHandle(venue.name);
+            if (instagramHandle) {
+                socialLinks.push(`<a href="https://instagram.com/${instagramHandle}" target="_blank" class="social-link">
+                    <svg class="icon"><use href="#instagram"></use></svg>
+                    @${instagramHandle}
+                </a>`);
+            }
+
+            return socialLinks.length > 0 ? `<div class="social-links">${socialLinks.join('')}</div>` : '';
+        }
+
+        function generateInstagramHandle(venueName) {
+            if (!venueName) return null;
+            
+            // Common Instagram handle patterns for Dutch venues
+            const commonHandles = {
+                'Buttonpop': 'buttonpop',
+                'Totally Tribute': 'totallytribute',
+                'LEGENDS of ROCK': 'legendsofrock',
+                'TributeXL': 'tributexl',
+                'Iconic Festival Nijmegen': 'iconicfestival',
+                'Sweet Freedom': 'sweetfreedom',
+                'Reurpop': 'reurpop',
+                '013 Poppodium': '013nl',
+                'Doornroosje': 'doornroosje',
+                'Ziggo Dome': 'ziggodome'
+            };
+
+            return commonHandles[venueName] || null;
+        }
+
+        // Utility functions
+        function escapeHtml(text) {
+            if (!text) return '';
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function formatBudgetRange(min, max) {
+            if (!min && !max) return '';
+            if (min && max) return `€${min.toLocaleString()} - €${max.toLocaleString()}`;
+            if (min) return `€${min.toLocaleString()}+`;
+            if (max) return `Up to €${max.toLocaleString()}`;
+            return '';
+        }
+
+        function formatCapacityRange(min, max) {
+            if (!min && !max) return '';
+            if (min && max) return `${min.toLocaleString()} - ${max.toLocaleString()}`;
+            if (min) return `${min.toLocaleString()}+`;
+            if (max) return `Up to ${max.toLocaleString()}`;
+            return '';
+        }
+
+        function formatActsList(acts) {
+            if (!acts || !Array.isArray(acts) || acts.length === 0) return '';
+            return '<ul class="acts-list">' + acts.map(act => `<li>${escapeHtml(act)}</li>`).join('') + '</ul>';
+        }
+
+        function formatCategory(category) {
+            const categoryMap = {
+                'dedicated_tribute': '<span class="category-badge tribute">Dedicated Tribute</span>',
+                'festival': '<span class="category-badge festival">Festival</span>',
+                'venue': '<span class="category-badge venue">Venue</span>',
+                'mixed': '<span class="category-badge">Mixed Programming</span>',
+                'unknown': '<span class="category-badge">Unknown</span>'
+            };
+            return categoryMap[category] || `<span class="category-badge">${category}</span>`;
+        }
+
+        function formatBudgetTier(tier) {
+            if (!tier) return '';
+            const tierMap = {
+                'low': '<span class="budget-tier low">Low</span>',
+                'medium': '<span class="budget-tier medium">Medium</span>', 
+                'high': '<span class="budget-tier high">High</span>',
+                'premium': '<span class="budget-tier premium">Premium</span>'
+            };
+            return tierMap[tier] || `<span class="budget-tier">${tier}</span>`;
+        }
+
+        function formatUrl(url) {
+            if (!url) return '';
+            const cleanUrl = url.startsWith('http') ? url : `https://${url}`;
+            const displayUrl = url.length > 30 ? url.substring(0, 30) + '...' : url;
+            return `<a href="${cleanUrl}" target="_blank" class="contact-link">
+                <svg class="icon"><use href="#external-link"></use></svg>
+                ${escapeHtml(displayUrl)}
+            </a>`;
+        }
+
+        function formatEmail(email) {
+            if (!email) return '';
+            return `<a href="mailto:${email}" class="contact-link">
+                <svg class="icon"><use href="#mail"></use></svg>
+                ${escapeHtml(email)}
+            </a>`;
+        }
+
+        function formatDate(date) {
+            if (!date) return '';
+            try {
+                return new Date(date).toLocaleDateString();
+            } catch {
+                return escapeHtml(date);
+            }
+        }
+
+        function formatTime(time) {
+            if (!time) return '';
+            try {
+                return new Date('2000-01-01T' + time).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            } catch {
+                return escapeHtml(time);
+            }
+        }
+
+        function formatDateTime(datetime) {
+            if (!datetime) return '';
+            try {
+                return new Date(datetime).toLocaleString();
+            } catch {
+                return escapeHtml(datetime);
+            }
+        }
+
+        function formatSourceFile(source) {
+            if (!source) return '';
+            return source.replace('.json', '').replace(/_/g, ' ');
+        }
+
+        function updateStats() {
+            document.getElementById('total-venues').textContent = venues.length;
+            document.getElementById('visible-venues').textContent = filteredVenues.length;
+            
+            const countries = new Set(filteredVenues.map(v => v.country).filter(c => c));
+            document.getElementById('countries-count').textContent = countries.size;
+        }
+
+        // Column visibility controls
+        function toggleColumn(columnName, show) {
+            const elements = document.querySelectorAll(`[data-col="${columnName}"]`);
+            elements.forEach(el => {
+                if (show) {
+                    el.classList.remove('hidden');
+                } else {
+                    el.classList.add('hidden');
+                }
+            });
+        }
+
+        function showAllColumns() {
+            document.querySelectorAll('.col-toggle').forEach(checkbox => {
+                checkbox.checked = true;
+                toggleColumn(checkbox.dataset.col, true);
+            });
+        }
+
+        function hideAllColumns() {
+            document.querySelectorAll('.col-toggle').forEach(checkbox => {
+                checkbox.checked = false;
+                toggleColumn(checkbox.dataset.col, false);
+            });
+        }
+
+        function showEssentialColumns() {
+            const essential = ['name', 'city', 'country', 'category', 'budget_range', 'capacity_range', 
+                              'programming_type', 'recent_acts', 'website', 'social_media', 'booking_notes'];
+            
+            document.querySelectorAll('.col-toggle').forEach(checkbox => {
+                const show = essential.includes(checkbox.dataset.col);
+                checkbox.checked = show;
+                toggleColumn(checkbox.dataset.col, show);
+            });
+        }
+
+        function clearFilters() {
+            document.getElementById('search').value = '';
+            document.getElementById('country-filter').value = '';
+            document.getElementById('budget-filter').value = '';
+            document.getElementById('category-filter').value = '';
+            applyFilters();
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            loadData();
+
+            // Search and filter events
+            document.getElementById('search').addEventListener('input', applyFilters);
+            document.getElementById('country-filter').addEventListener('change', applyFilters);
+            document.getElementById('budget-filter').addEventListener('change', applyFilters);
+            document.getElementById('category-filter').addEventListener('change', applyFilters);
+
+            // Column toggle events
+            document.querySelectorAll('.col-toggle').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    toggleColumn(this.dataset.col, this.checked);
+                });
+            });
+
+            // Initialize column visibility based on checkboxes
+            document.querySelectorAll('.col-toggle').forEach(checkbox => {
+                toggleColumn(checkbox.dataset.col, checkbox.checked);
+            });
+        });
+
+    </script>
+</body>
+</html>

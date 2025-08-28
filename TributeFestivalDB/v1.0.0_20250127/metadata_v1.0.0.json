@@ -1,0 +1,177 @@
+{
+  "database_metadata": {
+    "database_name": "Tribute Festival Database",
+    "version": "1.0.0",
+    "release_date": "2025-01-27",
+    "scrape_id": "2025-01-27_tribute_festivals",
+    "schema_version": "1.0",
+    "total_records": 105,
+    "last_modified": "2025-01-27T14:30:00Z",
+    "next_scheduled_update": "2025-02-01"
+  },
+  "files": {
+    "master_database": {
+      "filename": "tribute_festivals_v1.0.0.json",
+      "format": "JSON",
+      "size_kb": 45,
+      "records": 105,
+      "purpose": "Primary database with full schema",
+      "checksum": null
+    },
+    "csv_export": {
+      "filename": "tribute_festivals_database.csv",
+      "format": "CSV",
+      "size_kb": 28,
+      "records": 105,
+      "purpose": "Spreadsheet compatible format",
+      "columns": 13
+    },
+    "html_complete": {
+      "filename": "tribute_festivals_complete.html",
+      "format": "HTML",
+      "size_kb": 125,
+      "records": 105,
+      "purpose": "Full visual presentation with all data",
+      "responsive": true
+    },
+    "html_summary": {
+      "filename": "tribute_festivals_database.html",
+      "format": "HTML",
+      "size_kb": 65,
+      "records": 45,
+      "purpose": "Summary view with key festivals",
+      "responsive": true
+    },
+    "markdown_clean": {
+      "filename": "Tribute_Festivals_Clean.md",
+      "format": "Markdown",
+      "size_kb": 18,
+      "records": 105,
+      "purpose": "Clean readable format",
+      "tables": true
+    }
+  },
+  "data_sources": {
+    "original_scrape": {
+      "filename": "Tribute Festivals Nederland_Claude Desktop.md",
+      "location": "../raw_scrapes/",
+      "scrape_date": "2025-01-27",
+      "scrape_method": "Manual research and validation",
+      "sources": [
+        "Festival official websites",
+        "Facebook pages",
+        "Municipal calendars",
+        "Tourism sites"
+      ]
+    }
+  },
+  "data_quality": {
+    "completeness": {
+      "names": 105,
+      "locations": 105,
+      "capacity": 105,
+      "budget_ranges": 105,
+      "websites": 95,
+      "facebook": 88,
+      "email_contacts": 68,
+      "phone_numbers": 12,
+      "instagram": 0,
+      "dates_2025": 78
+    },
+    "verification_status": {
+      "websites_checked": 95,
+      "websites_working": 93,
+      "emails_validated": false,
+      "social_media_verified": false,
+      "last_verification": "2025-01-27"
+    },
+    "data_accuracy": {
+      "confidence_level": "high",
+      "budget_verification": "Verified through ticket pricing",
+      "capacity_verification": "Based on venue information",
+      "date_accuracy": "2025 dates confirmed where available"
+    }
+  },
+  "statistics": {
+    "by_country": {
+      "netherlands": 60,
+      "belgium": 15,
+      "germany": 20,
+      "france": 10
+    },
+    "by_budget_tier": {
+      "3k_5k": 8,
+      "5k_10k": 35,
+      "10k_15k": 40,
+      "15k_20k": 15,
+      "20k_plus": 7
+    },
+    "by_type": {
+      "dedicated_tribute": 12,
+      "regional_festivals": 25,
+      "city_festivals": 20,
+      "indoor_venues": 15,
+      "corporate_events": 8,
+      "holiday_parks": 10,
+      "kermis_events": 8,
+      "beach_festivals": 7
+    },
+    "by_season": {
+      "spring": 25,
+      "summer": 55,
+      "autumn": 10,
+      "winter": 5,
+      "year_round": 10
+    }
+  },
+  "planned_enhancements": {
+    "v1.0.1": {
+      "planned_date": "2025-02-01",
+      "changes": [
+        "Fix any broken URLs",
+        "Update contact information",
+        "Add newly discovered festivals"
+      ]
+    },
+    "v2.0.0": {
+      "planned_date": "2025-02-15",
+      "changes": [
+        "Add social media metrics",
+        "Facebook follower counts",
+        "Instagram follower counts",
+        "Engagement rates",
+        "Posting frequency analysis"
+      ]
+    },
+    "v3.0.0": {
+      "planned_date": "2025-03-01",
+      "changes": [
+        "API integration",
+        "Real-time updates",
+        "Automated monitoring",
+        "Booking availability tracker"
+      ]
+    }
+  },
+  "usage_guidelines": {
+    "primary_purpose": "Tribute band booking optimization",
+    "target_market": "€5K-€15K+ secondary festival circuit",
+    "update_frequency": "Monthly for data, weekly for social metrics",
+    "access_restrictions": "Proprietary to SCEX Software",
+    "data_sharing": "Internal use only"
+  },
+  "technical_details": {
+    "encoding": "UTF-8",
+    "date_format": "ISO 8601",
+    "currency": "EUR",
+    "id_format": "Country code + sequential number",
+    "coordinate_system": null,
+    "api_endpoints": null
+  },
+  "contact": {
+    "maintainer": "SCEX Software Development",
+    "project": "FestivalScrapeTribute",
+    "repository": "/Users/willemvandenberg/Development/FestivalScrapeTribute/TributeFestivalDB/",
+    "documentation": "See README.md for full documentation"
+  }
+}

@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Tribute Band Venue Database - All 171 Venues</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.css" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --background: 223 84% 2%;
+            --foreground: 210 40% 98%;
+            --card: 222.2 84% 4.9%;
+            --card-foreground: 210 40% 98%;
+            --popover: 222.2 84% 4.9%;
+            --popover-foreground: 210 40% 98%;
+            --primary: 210 40% 98%;
+            --primary-foreground: 222.2 84% 4.9%;
+            --secondary: 217.2 32.6% 17.5%;
+            --secondary-foreground: 210 40% 98%;
+            --muted: 217.2 32.6% 17.5%;
+            --muted-foreground: 215 20.2% 65.1%;
+            --accent: 217.2 32.6% 17.5%;
+            --accent-foreground: 210 40% 98%;
+            --destructive: 0 62.8% 30.6%;
+            --destructive-foreground: 210 40% 98%;
+            --border: 217.2 32.6% 17.5%;
+            --input: 217.2 32.6% 17.5%;
+            --ring: 212.7 26.8% 83.9%;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+            line-height: 1.5;
+        }
+
+        /* Header Styles */
+        .header {
+            background: hsl(var(--card));
+            border-bottom: 1px solid hsl(var(--border));
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.25rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, hsl(217 91% 60%), hsl(212 100% 45%));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            margin: 0;
+            color: hsl(var(--muted-foreground));
+            font-size: 1.125rem;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 100%;
+            padding: 1rem;
+        }
+
+        /* Stats Cards */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .stat-card h3 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2rem;
+            font-weight: 700;
+            color: hsl(217 91% 60%);
+        }
+
+        .stat-card p {
+            margin: 0;
+            color: hsl(var(--muted-foreground));
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* Controls Section */
+        .controls {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .controls-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .control-group label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: hsl(var(--muted-foreground));
+        }
+
+        .input, .select {
+            padding: 0.5rem 0.75rem;
+            background: hsl(var(--background));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.375rem;
+            color: hsl(var(--foreground));
+            font-size: 0.875rem;
+        }
+
+        .input:focus, .select:focus {
+            outline: none;
+            ring: 2px;
+            ring-color: hsl(var(--ring));
+            border-color: hsl(var(--ring));
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            border-radius: 0.375rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: hsl(217 91% 60%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: hsl(217 91% 55%);
+        }
+
+        .btn-secondary {
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+            border: 1px solid hsl(var(--border));
+        }
+
+        .btn-secondary:hover {
+            background: hsl(var(--accent));
+        }
+
+        .btn-sm {
+            padding: 0.25rem 0.5rem;
+            font-size: 0.75rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        /* Column Management */
+        .column-controls {
+            background: hsl(var(--muted));
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .column-controls h4 {
+            margin: 0 0 0.5rem 0;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: hsl(var(--foreground));
+        }
+
+        .column-toggles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .column-toggle {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            background: hsl(var(--background));
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+        }
+
+        .column-toggle input[type="checkbox"] {
+            margin: 0;
+        }
+
+        /* Table Styles */
+        .table-container {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.75rem;
+            overflow: hidden;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            overflow-y: auto;
+            max-height: 80vh;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.875rem;
+        }
+
+        .table th {
+            background: hsl(var(--muted));
+            color: hsl(var(--muted-foreground));
+            font-weight: 600;
+            text-align: left;
+            padding: 0.75rem;
+            border-bottom: 1px solid hsl(var(--border));
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+
+        .table th:hover {
+            background: hsl(var(--accent));
+            color: hsl(var(--accent-foreground));
+        }
+
+        .table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid hsl(var(--border));
+            vertical-align: top;
+        }
+
+        .table tbody tr {
+            transition: background-color 0.2s;
+        }
+
+        .table tbody tr:hover {
+            background: hsl(var(--muted));
+        }
+
+        /* Cell Content Styles */
+        .cell-content {
+            max-width: 200px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .cell-content.expanded {
+            max-width: none;
+            white-space: normal;
+            word-wrap: break-word;
+        }
+
+        .text-truncate {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            border-radius: 0.25rem;
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+        }
+
+        .badge.premium {
+            background: hsl(45 93% 47%);
+            color: hsl(26 83% 14%);
+        }
+
+        .badge.mid-tier {
+            background: hsl(217 91% 60%);
+            color: white;
+        }
+
+        .badge.budget {
+            background: hsl(142 71% 45%);
+            color: white;
+        }
+
+        /* Social Links */
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            color: hsl(217 91% 60%);
+            text-decoration: none;
+            font-size: 0.75rem;
+        }
+
+        .social-link:hover {
+            text-decoration: underline;
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        /* Array Display */
+        .array-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-size: 0.75rem;
+        }
+
+        .array-list li {
+            padding: 0.125rem 0;
+            color: hsl(var(--muted-foreground));
+        }
+
+        /* Loading State */
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem;
+            color: hsl(var(--muted-foreground));
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0.5rem;
+            }
+
+            .header {
+                padding: 1rem;
+            }
+
+            .header h1 {
+                font-size: 1.75rem;
+            }
+
+            .controls-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Sort indicators */
+        .sort-asc::after {
+            content: " ↑";
+            color: hsl(217 91% 60%);
+        }
+
+        .sort-desc::after {
+            content: " ↓";
+            color: hsl(217 91% 60%);
+        }
+
+        /* Performance optimizations */
+        .table-wrapper {
+            contain: layout style paint;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Complete Tribute Band Venue Database</h1>
+        <p>All 171 venues with comprehensive data from consolidated sources</p>
+    </div>
+
+    <div class="container">
+        <div class="stats" id="stats">
+            <div class="stat-card">
+                <h3 id="total-venues">171</h3>
+                <p>Total Venues</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="countries-count">0</h3>
+                <p>Countries</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="tribute-festivals">0</h3>
+                <p>Tribute Festivals</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="verified-contacts">0</h3>
+                <p>Verified Contacts</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="search">Search venues</label>
+                    <input type="text" id="search" class="input" placeholder="Search by name, city, country...">
+                </div>
+                <div class="control-group">
+                    <label for="country-filter">Filter by Country</label>
+                    <select id="country-filter" class="select">
+                        <option value="">All Countries</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="category-filter">Filter by Category</label>
+                    <select id="category-filter" class="select">
+                        <option value="">All Categories</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="budget-filter">Filter by Budget Tier</label>
+                    <select id="budget-filter" class="select">
+                        <option value="">All Budget Tiers</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="btn-group">
+                <button class="btn btn-secondary btn-sm" onclick="resetFilters()">Reset Filters</button>
+                <button class="btn btn-secondary btn-sm" onclick="exportData()">Export CSV</button>
+                <button class="btn btn-primary btn-sm" onclick="toggleColumnManager()">Manage Columns</button>
+            </div>
+        </div>
+
+        <div class="column-controls" id="column-manager" style="display: none;">
+            <h4>Column Visibility</h4>
+            <div class="column-toggles" id="column-toggles"></div>
+            <div class="btn-group">
+                <button class="btn btn-secondary btn-sm" onclick="showAllColumns()">Show All</button>
+                <button class="btn btn-secondary btn-sm" onclick="showEssentialColumns()">Essential Only</button>
+                <button class="btn btn-secondary btn-sm" onclick="toggleColumnManager()">Close</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <div class="table-wrapper">
+                <table class="table" id="venue-table">
+                    <thead>
+                        <tr id="table-header"></tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <tr>
+                            <td colspan="100%" class="loading">Loading all venue data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global data storage
+        let venueData = [];
+        let filteredData = [];
+        let currentSort = { column: null, direction: 'asc' };
+        
+        // Column definitions with all attributes
+        const allColumns = [
+            { key: 'id', label: 'ID', essential: true, width: '80px' },
+            { key: 'name', label: 'Name', essential: true, width: '200px' },
+            { key: 'city', label: 'City', essential: true, width: '120px' },
+            { key: 'country', label: 'Country', essential: true, width: '100px' },
+            { key: 'province', label: 'Province', essential: false, width: '120px' },
+            { key: 'category', label: 'Category', essential: true, width: '140px' },
+            { key: 'venue_name', label: 'Venue Name', essential: false, width: '180px' },
+            { key: 'venue_type', label: 'Venue Type', essential: true, width: '120px' },
+            { key: 'capacity_min', label: 'Min Capacity', essential: false, width: '100px' },
+            { key: 'capacity_max', label: 'Max Capacity', essential: false, width: '100px' },
+            { key: 'budget_min', label: 'Min Budget', essential: true, width: '100px' },
+            { key: 'budget_max', label: 'Max Budget', essential: true, width: '100px' },
+            { key: 'budget_tier', label: 'Budget Tier', essential: true, width: '100px' },
+            { key: 'per_band', label: 'Per Band', essential: false, width: '100px' },
+            { key: 'programming_type', label: 'Programming Type', essential: true, width: '140px' },
+            { key: 'programming_frequency', label: 'Programming Frequency', essential: false, width: '160px' },
+            { key: 'programming_description', label: 'Programming Description', essential: false, width: '200px' },
+            { key: 'recent_acts', label: 'Recent Acts', essential: false, width: '200px' },
+            { key: 'typical_acts', label: 'Typical Acts', essential: false, width: '200px' },
+            { key: 'website', label: 'Website', essential: true, width: '150px' },
+            { key: 'email', label: 'Email', essential: true, width: '180px' },
+            { key: 'facebook', label: 'Facebook', essential: false, width: '120px' },
+            { key: 'facebook_url', label: 'Facebook URL', essential: false, width: '150px' },
+            { key: 'ticketmaster_url', label: 'Ticketmaster URL', essential: false, width: '150px' },
+            { key: 'ticketmaster_id', label: 'Ticketmaster ID', essential: false, width: '120px' },
+            { key: 'approach', label: 'Approach', essential: true, width: '100px' },
+            { key: 'partner', label: 'Partner', essential: false, width: '120px' },
+            { key: 'booking_notes', label: 'Booking Notes', essential: true, width: '200px' },
+            { key: 'date', label: 'Date', essential: false, width: '100px' },
+            { key: 'time', label: 'Time', essential: false, width: '80px' },
+            { key: 'dates_2025', label: '2025 Dates', essential: false, width: '120px' },
+            { key: 'dates_2026', label: '2026 Dates', essential: false, width: '120px' },
+            { key: 'duration', label: 'Duration', essential: false, width: '100px' },
+            { key: 'last_verified', label: 'Last Verified', essential: false, width: '120px' },
+            { key: 'discovered_at', label: 'Discovered At', essential: false, width: '120px' },
+            { key: 'source_file', label: 'Source File', essential: false, width: '180px' }
+        ];
+        
+        let visibleColumns = new Set(allColumns.filter(col => col.essential).map(col => col.key));
+
+        // Load and initialize data
+        async function loadVenueData() {
+            try {
+                const response = await fetch('./consolidated_venue_data.json');
+                venueData = await response.json();
+                
+                if (!Array.isArray(venueData) || venueData.length === 0) {
+                    throw new Error('No venue data found or invalid format');
+                }
+                
+                console.log(`Loaded ${venueData.length} venues with all attributes`);
+                
+                // Initialize filters and stats
+                populateFilters();
+                updateStats();
+                
+                // Set initial filtered data
+                filteredData = [...venueData];
+                
+                // Render table
+                renderTable();
+                
+            } catch (error) {
+                console.error('Error loading venue data:', error);
+                document.getElementById('table-body').innerHTML = 
+                    `<tr><td colspan="100%" style="text-align: center; color: hsl(0 62.8% 30.6%); padding: 2rem;">
+                        Error loading venue data: ${error.message}
+                    </td></tr>`;
+            }
+        }
+
+        // Populate filter dropdowns
+        function populateFilters() {
+            const countries = [...new Set(venueData.map(v => v.country).filter(Boolean))].sort();
+            const categories = [...new Set(venueData.map(v => v.category).filter(Boolean))].sort();
+            const budgetTiers = [...new Set(venueData.map(v => v.budget_tier).filter(Boolean))].sort();
+
+            populateSelect('country-filter', countries);
+            populateSelect('category-filter', categories);
+            populateSelect('budget-filter', budgetTiers);
+        }
+
+        function populateSelect(id, options) {
+            const select = document.getElementById(id);
+            const currentValue = select.value;
+            
+            // Keep the "All" option and add new options
+            select.innerHTML = select.children[0].outerHTML;
+            
+            options.forEach(option => {
+                const optionElement = document.createElement('option');
+                optionElement.value = option;
+                optionElement.textContent = option;
+                select.appendChild(optionElement);
+            });
+            
+            if (currentValue) select.value = currentValue;
+        }
+
+        // Update statistics
+        function updateStats() {
+            const countries = new Set(filteredData.map(v => v.country).filter(Boolean));
+            const tributeFestivals = filteredData.filter(v => v.category === 'dedicated_tribute').length;
+            const verifiedContacts = filteredData.filter(v => v.email || v.website).length;
+
+            document.getElementById('total-venues').textContent = filteredData.length;
+            document.getElementById('countries-count').textContent = countries.size;
+            document.getElementById('tribute-festivals').textContent = tributeFestivals;
+            document.getElementById('verified-contacts').textContent = verifiedContacts;
+        }
+
+        // Render table header
+        function renderTableHeader() {
+            const headerRow = document.getElementById('table-header');
+            headerRow.innerHTML = '';
+
+            allColumns.forEach(column => {
+                if (visibleColumns.has(column.key)) {
+                    const th = document.createElement('th');
+                    th.textContent = column.label;
+                    th.style.width = column.width;
+                    th.onclick = () => sortTable(column.key);
+                    
+                    if (currentSort.column === column.key) {
+                        th.classList.add(currentSort.direction === 'asc' ? 'sort-asc' : 'sort-desc');
+                    }
+                    
+                    headerRow.appendChild(th);
+                }
+            });
+        }
+
+        // Render table body
+        function renderTableBody() {
+            const tbody = document.getElementById('table-body');
+            tbody.innerHTML = '';
+
+            if (filteredData.length === 0) {
+                const row = document.createElement('tr');
+                const cell = document.createElement('td');
+                cell.colSpan = visibleColumns.size;
+                cell.textContent = 'No venues match the current filters';
+                cell.style.textAlign = 'center';
+                cell.style.padding = '2rem';
+                cell.style.color = 'hsl(var(--muted-foreground))';
+                row.appendChild(cell);
+                tbody.appendChild(row);
+                return;
+            }
+
+            filteredData.forEach(venue => {
+                const row = document.createElement('tr');
+                
+                allColumns.forEach(column => {
+                    if (visibleColumns.has(column.key)) {
+                        const cell = document.createElement('td');
+                        cell.innerHTML = formatCellContent(venue[column.key], column.key);
+                        row.appendChild(cell);
+                    }
+                });
+                
+                tbody.appendChild(row);
+            });
+        }
+
+        // Format cell content based on data type
+        function formatCellContent(value, key) {
+            if (!value && value !== 0) return '<span style="color: hsl(var(--muted-foreground));">—</span>';
+
+            switch (key) {
+                case 'budget_tier':
+                    return `<span class="badge ${value}">${value}</span>`;
+                    
+                case 'website':
+                    if (value && !value.startsWith('http')) {
+                        value = 'https://' + value;
+                    }
+                    return value ? `<a href="${value}" target="_blank" class="social-link">🌐 ${value.replace(/^https?:\/\//, '')}</a>` : '';
+                    
+                case 'email':
+                    return value ? `<a href="mailto:${value}" class="social-link">✉️ ${value}</a>` : '';
+                    
+                case 'facebook_url':
+                case 'ticketmaster_url':
+                    return value ? `<a href="${value}" target="_blank" class="social-link">🔗 Link</a>` : '';
+                    
+                case 'recent_acts':
+                case 'typical_acts':
+                    if (Array.isArray(value) && value.length > 0) {
+                        return `<ul class="array-list">${value.map(act => `<li>${act}</li>`).join('')}</ul>`;
+                    }
+                    return '';
+                    
+                case 'budget_min':
+                case 'budget_max':
+                case 'capacity_min':
+                case 'capacity_max':
+                    return value ? value.toLocaleString() : '';
+                    
+                case 'booking_notes':
+                case 'programming_description':
+                    if (value && value.length > 100) {
+                        const truncated = value.substring(0, 100) + '...';
+                        return `<div class="cell-content" title="${value}">${truncated}</div>`;
+                    }
+                    return value || '';
+                    
+                default:
+                    return value || '';
+            }
+        }
+
+        // Complete table render
+        function renderTable() {
+            renderTableHeader();
+            renderTableBody();
+        }
+
+        // Sort functionality
+        function sortTable(column) {
+            if (currentSort.column === column) {
+                currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';
+            } else {
+                currentSort.column = column;
+                currentSort.direction = 'asc';
+            }
+
+            filteredData.sort((a, b) => {
+                let valueA = a[column];
+                let valueB = b[column];
+
+                // Handle null/undefined values
+                if (!valueA && valueA !== 0) valueA = '';
+                if (!valueB && valueB !== 0) valueB = '';
+
+                // Handle arrays (for recent_acts, typical_acts)
+                if (Array.isArray(valueA)) valueA = valueA.join(', ');
+                if (Array.isArray(valueB)) valueB = valueB.join(', ');
+
+                // Numeric comparison for budget and capacity fields
+                if (['budget_min', 'budget_max', 'capacity_min', 'capacity_max'].includes(column)) {
+                    valueA = parseFloat(valueA) || 0;
+                    valueB = parseFloat(valueB) || 0;
+                    return currentSort.direction === 'asc' ? valueA - valueB : valueB - valueA;
+                }
+
+                // String comparison
+                const comparison = valueA.toString().localeCompare(valueB.toString());
+                return currentSort.direction === 'asc' ? comparison : -comparison;
+            });
+
+            renderTable();
+        }
+
+        // Filter functionality
+        function applyFilters() {
+            const searchTerm = document.getElementById('search').value.toLowerCase();
+            const countryFilter = document.getElementById('country-filter').value;
+            const categoryFilter = document.getElementById('category-filter').value;
+            const budgetFilter = document.getElementById('budget-filter').value;
+
+            filteredData = venueData.filter(venue => {
+                // Search filter
+                if (searchTerm) {
+                    const searchableText = [
+                        venue.name, venue.city, venue.country, venue.province,
+                        venue.venue_name, venue.category, venue.programming_type
+                    ].join(' ').toLowerCase();
+                    
+                    if (!searchableText.includes(searchTerm)) return false;
+                }
+
+                // Dropdown filters
+                if (countryFilter && venue.country !== countryFilter) return false;
+                if (categoryFilter && venue.category !== categoryFilter) return false;
+                if (budgetFilter && venue.budget_tier !== budgetFilter) return false;
+
+                return true;
+            });
+
+            updateStats();
+            renderTable();
+        }
+
+        // Reset filters
+        function resetFilters() {
+            document.getElementById('search').value = '';
+            document.getElementById('country-filter').value = '';
+            document.getElementById('category-filter').value = '';
+            document.getElementById('budget-filter').value = '';
+            
+            filteredData = [...venueData];
+            updateStats();
+            renderTable();
+        }
+
+        // Column management
+        function createColumnToggles() {
+            const container = document.getElementById('column-toggles');
+            container.innerHTML = '';
+
+            allColumns.forEach(column => {
+                const toggle = document.createElement('div');
+                toggle.className = 'column-toggle';
+                
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.id = `col-${column.key}`;
+                checkbox.checked = visibleColumns.has(column.key);
+                checkbox.onchange = () => toggleColumn(column.key);
+                
+                const label = document.createElement('label');
+                label.htmlFor = `col-${column.key}`;
+                label.textContent = column.label;
+                if (column.essential) {
+                    label.style.fontWeight = '600';
+                }
+                
+                toggle.appendChild(checkbox);
+                toggle.appendChild(label);
+                container.appendChild(toggle);
+            });
+        }
+
+        function toggleColumn(columnKey) {
+            if (visibleColumns.has(columnKey)) {
+                visibleColumns.delete(columnKey);
+            } else {
+                visibleColumns.add(columnKey);
+            }
+            renderTable();
+        }
+
+        function toggleColumnManager() {
+            const manager = document.getElementById('column-manager');
+            if (manager.style.display === 'none') {
+                manager.style.display = 'block';
+                createColumnToggles();
+            } else {
+                manager.style.display = 'none';
+            }
+        }
+
+        function showAllColumns() {
+            visibleColumns = new Set(allColumns.map(col => col.key));
+            createColumnToggles();
+            renderTable();
+        }
+
+        function showEssentialColumns() {
+            visibleColumns = new Set(allColumns.filter(col => col.essential).map(col => col.key));
+            createColumnToggles();
+            renderTable();
+        }
+
+        // Export functionality
+        function exportData() {
+            const headers = allColumns.filter(col => visibleColumns.has(col.key)).map(col => col.label);
+            const csvContent = [
+                headers.join(','),
+                ...filteredData.map(venue => 
+                    allColumns
+                        .filter(col => visibleColumns.has(col.key))
+                        .map(col => {
+                            let value = venue[col.key];
+                            if (Array.isArray(value)) value = value.join('; ');
+                            if (value === null || value === undefined) value = '';
+                            return `"${value.toString().replace(/"/g, '""')}"`;
+                        })
+                        .join(',')
+                )
+            ].join('\n');
+
+            const blob = new Blob([csvContent], { type: 'text/csv' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `tribute_venues_${new Date().toISOString().split('T')[0]}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Event listeners
+        document.getElementById('search').addEventListener('input', applyFilters);
+        document.getElementById('country-filter').addEventListener('change', applyFilters);
+        document.getElementById('category-filter').addEventListener('change', applyFilters);
+        document.getElementById('budget-filter').addEventListener('change', applyFilters);
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Initializing Complete Tribute Venue Database...');
+            loadVenueData();
+        });
+
+    </script>
+</body>
+</html>

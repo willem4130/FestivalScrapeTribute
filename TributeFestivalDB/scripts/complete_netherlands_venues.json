@@ -1,0 +1,335 @@
+{
+  "metadata": {
+    "extraction_date": "2025-08-28",
+    "source_file": "tribute_festivals_v1.0.0.json",
+    "total_netherlands_venues_found": 8,
+    "metadata_claimed_total": 60,
+    "discrepancy_note": "Metadata claims 60 Netherlands venues but only 8 were found in the actual JSON structure"
+  },
+  "netherlands_venues": [
+    {
+      "id": "NL001",
+      "name": "Iconic Festival Nijmegen",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Nijmegen",
+        "country": "Netherlands",
+        "venue_type": "Outdoor park"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 5000
+      },
+      "dates": {
+        "2025": "2025-05-10",
+        "frequency": "Annual"
+      },
+      "budget": {
+        "min_eur": 10000,
+        "max_eur": 20000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "iconicfestival.nl",
+        "email": "info@iconicfestival.nl",
+        "facebook": "@iconicfestival",
+        "instagram": null,
+        "phone": null
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["Queen Must Go On", "AC/DC tribute", "Bee Gees Forever"],
+        "genres": ["Rock", "Pop", "Classic"]
+      },
+      "notes": "6th edition, expanding venue",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL002",
+      "name": "Sweet Freedom",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Oosterbeek",
+        "country": "Netherlands",
+        "venue_type": "Outdoor venue"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "dates": {
+        "2025": "2025-05-10",
+        "frequency": "Annual"
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "sweetfreedom.nl",
+        "email": "info@sweetfreedom.nl",
+        "facebook": "@sweetfreedom",
+        "instagram": null,
+        "phone": null
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["Best tribute bands NL/BE"],
+        "genres": ["Mixed"]
+      },
+      "notes": "5th anniversary in 2026",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL003",
+      "name": "Buttonpop",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Lisse",
+        "country": "Netherlands",
+        "venue_type": "Castle grounds"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 5000
+      },
+      "dates": {
+        "2025": "2025-05-24",
+        "frequency": "Annual",
+        "status": "SOLD OUT"
+      },
+      "budget": {
+        "min_eur": 10000,
+        "max_eur": 20000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "buttonpop.nl",
+        "email": null,
+        "facebook": "@buttonpop",
+        "instagram": null,
+        "phone": null
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["ABBA tribute", "Status Quo tribute", "RHCP tribute"],
+        "genres": ["Pop", "Rock"]
+      },
+      "notes": "Premium festival, castle grounds venue",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL004",
+      "name": "Totally Tribute",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Gorinchem/Tiel",
+        "country": "Netherlands",
+        "venue_type": "Multi-location"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 8000
+      },
+      "dates": {
+        "2025": "2025-06-13/2025-06-15",
+        "frequency": "Annual"
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "totallytribute.nl",
+        "email": null,
+        "facebook": "@totallytribute",
+        "instagram": null,
+        "phone": null
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["21+ tribute bands per edition"],
+        "genres": ["Mixed"]
+      },
+      "notes": "Expanding format, multi-location",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL005",
+      "name": "LEGENDS of ROCK",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Arnhem",
+        "country": "Netherlands",
+        "venue_type": "Park Sonsbeek"
+      },
+      "capacity": {
+        "min": 8000,
+        "max": 15000
+      },
+      "dates": {
+        "2025": "2025-07-11/2025-07-13",
+        "frequency": "Annual"
+      },
+      "budget": {
+        "min_eur": 15000,
+        "max_eur": 25000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "legendsofrocktributetour.com",
+        "email": null,
+        "facebook": "@legendsofrock",
+        "instagram": null,
+        "phone": null
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["AC/DC tribute", "Metallica tribute", "Queen tribute"],
+        "genres": ["Rock", "Metal"]
+      },
+      "notes": "3-day festival, part of tour circuit",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL006",
+      "name": "TributeXL",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Arnhem",
+        "country": "Netherlands",
+        "venue_type": "GelreDome"
+      },
+      "capacity": {
+        "min": 25000,
+        "max": 40000
+      },
+      "dates": {
+        "2025": "Various",
+        "frequency": "Multiple per year"
+      },
+      "budget": {
+        "min_eur": 15000,
+        "max_eur": null,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "tributexl.nl",
+        "email": null,
+        "facebook": "@tributexl",
+        "instagram": null,
+        "phone": null,
+        "partner": "Radio 10"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["Bee Gees Forever", "Queen Must Go On"],
+        "genres": ["Pop", "Rock"]
+      },
+      "notes": "Major indoor event, GelreDome venue",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL007",
+      "name": "Reurpop",
+      "category": "regional_festivals",
+      "location": {
+        "city": "Ruurlo",
+        "country": "Netherlands",
+        "venue_type": "6 stages"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 8000
+      },
+      "dates": {
+        "2026": "2026-06-05/2026-06-07",
+        "frequency": "Annual"
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "reurpop.nl",
+        "email": "tickets@reurpop.nl",
+        "facebook": "@reurpop"
+      },
+      "programming": {
+        "type": "Mixed programming",
+        "tribute_percentage": 30,
+        "recent_acts": ["Mark's Hazes Tribute"]
+      },
+      "notes": "3-day format, 6 stages",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL030",
+      "name": "De Bonte Wever",
+      "category": "indoor_venues",
+      "location": {
+        "city": "Assen",
+        "country": "Netherlands",
+        "venue_type": "Hotel complex"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 3000
+      },
+      "dates": {
+        "frequency": "Year-round",
+        "tribute_nights": "Weekly"
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "currency": "EUR"
+      },
+      "contact": {
+        "website": "debontewever.nl",
+        "email": "info@debontewever.nl",
+        "facebook": "@debontewever"
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "recent_acts": ["Bee Gees tribute", "Queen tribute"]
+      },
+      "notes": "Hotel complex with weekly tribute shows",
+      "last_verified": "2025-01-27"
+    }
+  ],
+  "summary": {
+    "by_category": {
+      "dedicated_tribute": 6,
+      "regional_festivals": 1,
+      "indoor_venues": 1
+    },
+    "missing_categories": [
+      "city_festivals",
+      "holiday_parks", 
+      "corporate",
+      "kermis",
+      "beach_festivals"
+    ],
+    "total_capacity_range": {
+      "min": 2000,
+      "max": 40000
+    },
+    "budget_range": {
+      "min_eur": 8000,
+      "max_eur": 25000
+    },
+    "cities_covered": [
+      "Nijmegen",
+      "Oosterbeek", 
+      "Lisse",
+      "Gorinchem/Tiel",
+      "Arnhem",
+      "Ruurlo",
+      "Assen"
+    ]
+  }
+}

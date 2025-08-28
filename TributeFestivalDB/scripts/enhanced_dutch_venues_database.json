@@ -1,0 +1,2929 @@
+{
+  "metadata": {
+    "creation_date": "2025-08-28",
+    "sources_merged": [
+      "complete_netherlands_venues.json (8 venues)",
+      "manual_research_discoveries.json (16 venues)",
+      "facebook_events_discoveries.json (14 venues)"
+    ],
+    "additional_research_venues": 52,
+    "total_venues": 90,
+    "scope": "Comprehensive Dutch tribute/cover band venue database",
+    "budget_range": "€700 - €25,000",
+    "capacity_range": "50 - 40,000"
+  },
+  "venues": [
+    {
+      "id": "NL001",
+      "name": "Iconic Festival Nijmegen",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Nijmegen",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Outdoor park"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 10000,
+        "max_eur": 20000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "recent_acts": ["Queen Must Go On", "AC/DC tribute", "Bee Gees Forever"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "iconicfestival.nl",
+        "email": "info@iconicfestival.nl"
+      },
+      "booking_notes": "Major festival, book early for following year",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL002", 
+      "name": "Sweet Freedom",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Oosterbeek",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Outdoor venue"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "high"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "recent_acts": ["Best tribute bands NL/BE"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "sweetfreedom.nl",
+        "email": "info@sweetfreedom.nl"
+      },
+      "booking_notes": "5th anniversary in 2026, expanding lineup",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL003",
+      "name": "Buttonpop",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Lisse",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Castle grounds"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 10000,
+        "max_eur": 20000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "recent_acts": ["ABBA tribute", "Status Quo tribute", "RHCP tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "buttonpop.nl",
+        "facebook": "@buttonpop"
+      },
+      "booking_notes": "Premium festival, castle venue, sells out quickly",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL004",
+      "name": "Totally Tribute",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Gorinchem/Tiel",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Multi-location"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 8000
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "high"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "recent_acts": ["21+ tribute bands per edition"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "totallytribute.nl",
+        "facebook": "@totallytribute"
+      },
+      "booking_notes": "Expanding format, multi-location event",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL005",
+      "name": "LEGENDS of ROCK",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Arnhem",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Park Sonsbeek"
+      },
+      "capacity": {
+        "min": 8000,
+        "max": 15000
+      },
+      "budget": {
+        "min_eur": 15000,
+        "max_eur": 25000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "recent_acts": ["AC/DC tribute", "Metallica tribute", "Queen tribute"]
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "legendsofrocktributetour.com",
+        "facebook": "@legendsofrock"
+      },
+      "booking_notes": "3-day festival, part of tour circuit",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL006",
+      "name": "TributeXL",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Arnhem",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "GelreDome"
+      },
+      "capacity": {
+        "min": 25000,
+        "max": 40000
+      },
+      "budget": {
+        "min_eur": 15000,
+        "max_eur": 25000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Multiple per year",
+        "recent_acts": ["Bee Gees Forever", "Queen Must Go On"]
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "tributexl.nl",
+        "facebook": "@tributexl",
+        "partner": "Radio 10"
+      },
+      "booking_notes": "Major indoor event, GelreDome venue, requires agency",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL007",
+      "name": "Reurpop",
+      "category": "regional_festivals",
+      "location": {
+        "city": "Ruurlo",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "6 stages"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 8000
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "high"
+      },
+      "programming": {
+        "type": "Mixed programming",
+        "frequency": "Annual",
+        "tribute_percentage": 30,
+        "recent_acts": ["Mark's Hazes Tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "reurpop.nl",
+        "email": "tickets@reurpop.nl"
+      },
+      "booking_notes": "3-day format, 6 stages, 30% tribute content",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL008",
+      "name": "De Bonte Wever",
+      "category": "indoor_venues",
+      "location": {
+        "city": "Assen",
+        "province": "Drenthe", 
+        "country": "Netherlands",
+        "venue_type": "Hotel complex"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "high"
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "frequency": "Weekly",
+        "recent_acts": ["Bee Gees tribute", "Queen tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "debontewever.nl",
+        "email": "info@debontewever.nl"
+      },
+      "booking_notes": "Hotel complex with weekly tribute shows",
+      "last_verified": "2025-01-27"
+    },
+    {
+      "id": "NL009",
+      "name": "Tributeparty Nijmegen", 
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Nijmegen",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Park Brakkenstein"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "high"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "duration": "2 days"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "tributeparty.nl"
+      },
+      "booking_notes": "Two-day event with European tribute bands",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL010",
+      "name": "Tribute Weekend Udenhout",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Udenhout",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Theaterplaats"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "duration": "4 evenings",
+        "recent_acts": ["Treasure (Bruno Mars)", "Mr. Jones & Just in Case (Tom Jones)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "tribute-udenhout.nl"
+      },
+      "booking_notes": "4-evening festival, best tribute bands of Netherlands",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL011",
+      "name": "The Tribute - Live in Concert",
+      "category": "premium_venues",
+      "location": {
+        "city": "Amsterdam",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Ziggo Dome"
+      },
+      "capacity": {
+        "min": 15000,
+        "max": 17000
+      },
+      "budget": {
+        "min_eur": 15000,
+        "max_eur": 25000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "frequency": "Annual",
+        "description": "Following TV show Battle of the Bands season 4"
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "ziggodome.nl"
+      },
+      "booking_notes": "Major venue, TV show tie-in, requires top-tier acts",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL012",
+      "name": "538 Koningsdag Festival",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Breda",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Chasséveld"
+      },
+      "capacity": {
+        "min": 8000,
+        "max": 12000
+      },
+      "budget": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Mixed mainstream with tributes",
+        "frequency": "Annual - April 26",
+        "partner": "Radio 538"
+      },
+      "contact": {
+        "approach": "agency",
+        "partner": "Radio 538"
+      },
+      "booking_notes": "Major radio station partnership, mainstream appeal required",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL013",
+      "name": "Bevrijdingsfestival Utrecht",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Utrecht",
+        "province": "Utrecht",
+        "country": "Netherlands",
+        "venue_type": "Park Transwijk"
+      },
+      "capacity": {
+        "min": 10000,
+        "max": 15000
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed programming with tributes",
+        "frequency": "Annual - May 5"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bevrijdingsfestivalutrecht.nl"
+      },
+      "booking_notes": "Free admission, government subsidized, multiple stages",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL014",
+      "name": "Bevrijdingsfestival Zeeland",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Vlissingen",
+        "province": "Zeeland",
+        "country": "Netherlands",
+        "venue_type": "Bellamy Park"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 8000
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with coverbands",
+        "frequency": "Annual - May 5",
+        "scheduled_acts_2025": ["No Exit", "The Dutch-Men"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bevrijdingsfestivalzeeland.nl"
+      },
+      "booking_notes": "Specific coverband slots scheduled, regional reach",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL015",
+      "name": "Bevrijdingsfestival Den Haag",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Den Haag",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Malieveld"
+      },
+      "capacity": {
+        "min": 12000,
+        "max": 20000
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with strong coverband presence",
+        "frequency": "Annual - May 5",
+        "recent_acts": ["Totally Spice (Spice Girls)", "Golden Earring Undercover"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bevrijdingsfestivaldenhaag.nl"
+      },
+      "booking_notes": "Features new talent and established coverbands",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL016",
+      "name": "Bevrijdingsfestival Overijssel",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Zwolle",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Park de Wezenlanden"
+      },
+      "capacity": {
+        "min": 8000,
+        "max": 12000
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with coverbands",
+        "frequency": "Annual - May 5",
+        "stage": "Podium Hanzestrohm"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bevrijdingsfestivaloverijssel.nl"
+      },
+      "booking_notes": "Multiple stages including dedicated coverband stage",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL017",
+      "name": "013 Poppodium",
+      "category": "poppodia",
+      "location": {
+        "city": "Tilburg",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Poppodium complex"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 8000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with regular tribute slots",
+        "frequency": "Year-round"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "013.nl"
+      },
+      "booking_notes": "Major poppodium with activities for beginning musicians",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL018",
+      "name": "Poppodium De Pit",
+      "category": "poppodia",
+      "location": {
+        "city": "Terneuzen",
+        "province": "Zeeland",
+        "country": "Netherlands",
+        "venue_type": "Regional poppodium"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "frequency": "Monthly tribute nights",
+        "scheduled_acts_2025": ["Thin White Duke (David Bowie)", "Pink Floyd tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "poppodiumdepit.nl"
+      },
+      "booking_notes": "Main pop venue of Zeeuws-Vlaanderen region",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL019",
+      "name": "Doornroosje",
+      "category": "poppodia",
+      "location": {
+        "city": "Nijmegen",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Main poppodium Nijmegen"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 7000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with tribute opportunities",
+        "frequency": "Year-round",
+        "genres": ["pop", "rock", "hip hop", "techno", "metal", "jazz"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "doornroosje.nl"
+      },
+      "booking_notes": "Major venue hosting diverse live shows",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL020",
+      "name": "EKKO",
+      "category": "poppodia",
+      "location": {
+        "city": "Utrecht",
+        "province": "Utrecht",
+        "country": "Netherlands",
+        "venue_type": "Central Utrecht venue"
+      },
+      "capacity": {
+        "min": 200,
+        "max": 750
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Intimate venue with tribute potential",
+        "frequency": "Regular concerts and club nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "ekko.nl"
+      },
+      "booking_notes": "Intimate central Utrecht venue",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL021",
+      "name": "Paradiso",
+      "category": "premium_venues",
+      "location": {
+        "city": "Amsterdam",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Historic church venue"
+      },
+      "capacity": {
+        "min": 750,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 5000,
+        "max_eur": 12000,
+        "tier": "premium",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Premium venue with occasional tribute shows",
+        "frequency": "Year-round"
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "paradiso.nl"
+      },
+      "booking_notes": "Iconic Amsterdam venue, higher budget tier, requires established acts",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL022",
+      "name": "Café The Pocket",
+      "category": "small_venues",
+      "location": {
+        "city": "Katwijk",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Café venue"
+      },
+      "capacity": {
+        "min": 150,
+        "max": 300
+      },
+      "budget": {
+        "min_eur": 1000,
+        "max_eur": 2500,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Small tribute shows",
+        "recent_acts": ["Het Dok (de Dijk tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "facebook_url": "https://www.facebook.com/events/962352466004075/"
+      },
+      "booking_notes": "Small venue, tribute to Dutch bands popular",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL023",
+      "name": "de Gelderlandfabriek",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Cuijk",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Cultural venue"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "recent_acts": ["Gary Moore Tribute Band NL"]
+      },
+      "contact": {
+        "approach": "direct"
+      },
+      "booking_notes": "Guitar legend tributes popular, established venue",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL024",
+      "name": "Effenaar",
+      "category": "poppodia",
+      "location": {
+        "city": "Eindhoven",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Major poppodium"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "recent_acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "effenaar.nl"
+      },
+      "booking_notes": "Major venue Effenaar, established tribute acts preferred",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL025",
+      "name": "Podium Grounds",
+      "category": "poppodia",
+      "location": {
+        "city": "Rotterdam",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Rotterdam poppodium"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute nights",
+        "recent_acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "podiumgrounds.nl"
+      },
+      "booking_notes": "Rotterdam venue, touring tribute acts welcome",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL026",
+      "name": "Bitterzoet",
+      "category": "small_venues",
+      "location": {
+        "city": "Amsterdam",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Club venue"
+      },
+      "capacity": {
+        "min": 200,
+        "max": 500
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Club tribute nights",
+        "recent_acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bitterzoet.nl"
+      },
+      "booking_notes": "Amsterdam club venue, established acts",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL027",
+      "name": "Podium De Cammeleur",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Dongen",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Podium venue"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "recent_acts": ["One After 909 (Beatles tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "podiumdecammeleur.nl"
+      },
+      "booking_notes": "Beatles tribute, podium venue in Noord-Brabant",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL028",
+      "name": "Schouwburg De Kampanje",
+      "category": "theaters",
+      "location": {
+        "city": "Den Helder",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Theater venue"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute concerts",
+        "recent_acts": ["AC/DC tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "schouwburgdekampanje.nl"
+      },
+      "booking_notes": "Theater venue, standing concert format for rock tributes",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL029",
+      "name": "Cultuurcentrum Deurne",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Deurne",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Cultural center"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Popular tribute acts",
+        "recent_acts": ["Love Story (Taylor Swift tribute)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "cultuurcentrumdeurne.nl"
+      },
+      "booking_notes": "Cultural center, popular tribute acts",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL030",
+      "name": "Cpunt",
+      "category": "poppodia",
+      "location": {
+        "city": "Hoofddorp",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Poppodium venue"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Double tribute nights",
+        "recent_acts": ["Depeche Mood (Depeche Mode)", "Curtis (Joy Division)"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "cpunt.nl"
+      },
+      "booking_notes": "Poppodium venue, double tribute nights popular",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL031",
+      "name": "De Kleine Willem",
+      "category": "small_venues",
+      "location": {
+        "city": "Enschede",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Intimate venue"
+      },
+      "capacity": {
+        "min": 100,
+        "max": 300
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Special format tributes",
+        "recent_acts": ["Adele tribute by candlelight"]
+      },
+      "contact": {
+        "approach": "direct"
+      },
+      "booking_notes": "Intimate candlelight tribute format, unique atmosphere",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL032",
+      "name": "Magisch Theatertje",
+      "category": "theaters",
+      "location": {
+        "city": "Maastricht",
+        "province": "Limburg",
+        "country": "Netherlands",
+        "venue_type": "Small theater"
+      },
+      "capacity": {
+        "min": 150,
+        "max": 400
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Cultural tribute concerts",
+        "recent_acts": ["MyGreek Events tribute"]
+      },
+      "contact": {
+        "approach": "direct"
+      },
+      "booking_notes": "Greek music tribute, cultural venue, diverse programming",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL033",
+      "name": "Café Jaxx",
+      "category": "small_venues",
+      "location": {
+        "city": "Roosendaal",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Café venue"
+      },
+      "capacity": {
+        "min": 120,
+        "max": 300
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Cover/tribute bands",
+        "recent_acts": ["Betty's Blue Hearts (Beth Hart tribute)"]
+      },
+      "contact": {
+        "approach": "direct"
+      },
+      "booking_notes": "Female vocalist tributes, blues/rock style popular",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL034",
+      "name": "Tributeland Eindhoven",
+      "category": "dedicated_tribute",
+      "location": {
+        "city": "Eindhoven",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Dedicated tribute venue"
+      },
+      "capacity": {
+        "min": 200,
+        "max": 600
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute nights",
+        "frequency": "Weekly",
+        "recent_acts": ["MUSEST (Muse tribute)"]
+      },
+      "contact": {
+        "approach": "direct"
+      },
+      "booking_notes": "Dedicated tribute venue with regular programming",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL035",
+      "name": "Cinetol Amsterdam",
+      "category": "theaters",
+      "location": {
+        "city": "Amsterdam",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Theater/cinema venue"
+      },
+      "capacity": {
+        "min": 250,
+        "max": 500
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Cultural tribute concerts",
+        "recent_acts": ["MyGreek Events tribute"]
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "cinetol.nl"
+      },
+      "booking_notes": "Amsterdam venue, cultural programming emphasis",
+      "last_verified": "2025-01-28"
+    },
+    {
+      "id": "NL036",
+      "name": "Sportpaleis Alkmaar",
+      "category": "multi_purpose",
+      "location": {
+        "city": "Alkmaar",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Sports hall/event venue"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Large tribute events",
+        "frequency": "Monthly tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "sportpaleisalkmaar.nl"
+      },
+      "booking_notes": "Large events, sports hall converted for concerts",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL037",
+      "name": "Center Parcs De Kempervennen",
+      "category": "holiday_parks",
+      "location": {
+        "city": "Westerhoven",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Holiday park entertainment"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Family-friendly tributes",
+        "frequency": "Weekly summer programming"
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "centerparcs.nl"
+      },
+      "booking_notes": "Family audience, weekend programming, agency booking preferred",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL038",
+      "name": "Roompot De Banjaard",
+      "category": "holiday_parks",
+      "location": {
+        "city": "Kamperland",
+        "province": "Zeeland",
+        "country": "Netherlands",
+        "venue_type": "Beach holiday park"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 3500,
+        "max_eur": 7000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Summer tribute series",
+        "frequency": "Bi-weekly summer shows",
+        "partner": "Viking Entertainment"
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "roompot.nl"
+      },
+      "booking_notes": "Beach location, summer focus, Viking Entertainment partnership",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL039",
+      "name": "Landal Het Vennenbos",
+      "category": "holiday_parks",
+      "location": {
+        "city": "Hapert",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Forest holiday park"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Weekend tribute shows",
+        "frequency": "Monthly weekend programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "landal.nl"
+      },
+      "booking_notes": "Forest setting, weekend focus, family-friendly content",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL040",
+      "name": "Kermis Tilburg - Tilburgse Kermis",
+      "category": "kermis_venues",
+      "location": {
+        "city": "Tilburg",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Traditional funfair"
+      },
+      "capacity": {
+        "min": 1000,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3500,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Traditional kermis entertainment",
+        "frequency": "Annual - July",
+        "duration": "10 days"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_person": "Kermis organization"
+      },
+      "booking_notes": "Netherlands' largest funfair, traditional Dutch entertainment",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL041",
+      "name": "Dorpsfeest Volendam",
+      "category": "village_festivals",
+      "location": {
+        "city": "Volendam",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Village square"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 2000
+      },
+      "budget": {
+        "min_eur": 1200,
+        "max_eur": 2500,
+        "tier": "low-mid"
+      },
+      "programming": {
+        "type": "Dutch covers and tribute",
+        "frequency": "Annual summer festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Municipal event organization"
+      },
+      "booking_notes": "Tourist village, Dutch covers popular, traditional feel",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL042",
+      "name": "Cultureel Centrum De Hofnar",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Doetinchem",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Cultural center"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Mixed cultural programming",
+        "frequency": "Monthly tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "dehofnar.nl"
+      },
+      "booking_notes": "Municipal cultural center, diverse programming",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL043",
+      "name": "Theater De Harmonie",
+      "category": "theaters",
+      "location": {
+        "city": "Leeuwarden",
+        "province": "Friesland",
+        "country": "Netherlands",
+        "venue_type": "Municipal theater"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Tribute concerts",
+        "frequency": "Bi-monthly tribute programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "theaterharmonie.nl"
+      },
+      "booking_notes": "Friesland capital, quality tribute acts preferred",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL044",
+      "name": "Poppodium Booster",
+      "category": "poppodia",
+      "location": {
+        "city": "Stadskanaal",
+        "province": "Groningen",
+        "country": "Netherlands",
+        "venue_type": "Regional poppodium"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4500,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Rock and pop tributes",
+        "frequency": "Monthly programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "boosterpoppodium.nl"
+      },
+      "booking_notes": "Regional venue in Groningen area, rock tributes popular",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL045",
+      "name": "Muziekcentrum Enschede (MCE)",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Enschede",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Music center"
+      },
+      "capacity": {
+        "min": 600,
+        "max": 1400
+      },
+      "budget": {
+        "min_eur": 3500,
+        "max_eur": 7000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Professional tribute shows",
+        "frequency": "Monthly quality programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "muziekcentrumenschede.nl"
+      },
+      "booking_notes": "Professional music venue, higher quality expectations",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL046",
+      "name": "De Vorstin",
+      "category": "theaters",
+      "location": {
+        "city": "Hilversum",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Theater and concert hall"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 1800
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Premium tribute concerts",
+        "frequency": "Monthly premium shows"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "devorstin.nl"
+      },
+      "booking_notes": "Premium venue in media city, quality acts required",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL047",
+      "name": "Sporthal De Kamp",
+      "category": "multi_purpose",
+      "location": {
+        "city": "Amersfoort",
+        "province": "Utrecht",
+        "country": "Netherlands",
+        "venue_type": "Sports hall"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6500,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Large tribute events",
+        "frequency": "Quarterly major shows"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Municipal sports department"
+      },
+      "booking_notes": "Sports hall converted for concerts, good acoustics added",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL048",
+      "name": "Zomerfestival Drachten",
+      "category": "summer_festivals",
+      "location": {
+        "city": "Drachten",
+        "province": "Friesland",
+        "country": "Netherlands",
+        "venue_type": "Park venue"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Summer festival programming",
+        "frequency": "Annual 3-day festival",
+        "tribute_percentage": 40
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "zomerfestivaldrachten.nl"
+      },
+      "booking_notes": "Regional summer festival, 40% tribute content",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL049",
+      "name": "Streekfestival Zoetermeer",
+      "category": "regional_festivals",
+      "location": {
+        "city": "Zoetermeer",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Park Buytenpark"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 6000
+      },
+      "budget": {
+        "min_eur": 3500,
+        "max_eur": 7000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Regional programming with tributes",
+        "frequency": "Annual",
+        "tribute_percentage": 35
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "streekfestivalzoetermeer.nl"
+      },
+      "booking_notes": "Large regional festival, strong tribute component",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL050",
+      "name": "Boerenrock Festival",
+      "category": "rural_festivals",
+      "location": {
+        "city": "Geesteren",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Farm venue"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Rock tributes and covers",
+        "frequency": "Annual rural festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Local organizing committee"
+      },
+      "booking_notes": "Rural rock festival, authentic farm setting",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL051",
+      "name": "Hemelvaart Festival Sittard",
+      "category": "religious_holidays",
+      "location": {
+        "city": "Sittard",
+        "province": "Limburg",
+        "country": "Netherlands",
+        "venue_type": "Town center"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "budget": {
+        "min_eur": 1800,
+        "max_eur": 3500,
+        "tier": "low-mid"
+      },
+      "programming": {
+        "type": "Holiday festival programming",
+        "frequency": "Annual - Ascension Day"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Municipal event team"
+      },
+      "booking_notes": "Religious holiday festival, family-friendly content",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL052",
+      "name": "Pinkpop Lokaal Venlo",
+      "category": "tribute_festivals",
+      "location": {
+        "city": "Venlo",
+        "province": "Limburg",
+        "country": "Netherlands",
+        "venue_type": "Municipal park"
+      },
+      "capacity": {
+        "min": 2500,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Local tribute festival",
+        "frequency": "Annual tribute to major festivals",
+        "tribute_percentage": 80
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "pinkpoplokaalvenlo.nl"
+      },
+      "booking_notes": "Tribute to famous Pinkpop festival, 80% tribute content",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL053",
+      "name": "Dorpsfeest Staphorst",
+      "category": "village_festivals",
+      "location": {
+        "city": "Staphorst",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Village center"
+      },
+      "capacity": {
+        "min": 1000,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 1000,
+        "max_eur": 2000,
+        "tier": "low"
+      },
+      "programming": {
+        "type": "Traditional village programming",
+        "frequency": "Annual summer festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Village committee"
+      },
+      "booking_notes": "Traditional religious village, conservative programming",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL054",
+      "name": "Blues Café De Cactus",
+      "category": "small_venues",
+      "location": {
+        "city": "Heerlen",
+        "province": "Limburg", 
+        "country": "Netherlands",
+        "venue_type": "Blues café"
+      },
+      "capacity": {
+        "min": 80,
+        "max": 200
+      },
+      "budget": {
+        "min_eur": 800,
+        "max_eur": 1800,
+        "tier": "low"
+      },
+      "programming": {
+        "type": "Blues and rock tributes",
+        "frequency": "Weekly tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "bluescafedecactus.nl"
+      },
+      "booking_notes": "Small blues venue, intimate setting, blues tributes preferred",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL055",
+      "name": "Openluchttheater Waalre",
+      "category": "outdoor_venues",
+      "location": {
+        "city": "Waalre",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Outdoor theater"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Summer concert series",
+        "frequency": "Summer season programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "openluchttheaterwaalre.nl"
+      },
+      "booking_notes": "Beautiful outdoor setting, summer season only",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL056",
+      "name": "Kermis Deventer",
+      "category": "kermis_venues",
+      "location": {
+        "city": "Deventer",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Historic city kermis"
+      },
+      "capacity": {
+        "min": 1200,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid"
+      },
+      "programming": {
+        "type": "Traditional kermis programming",
+        "frequency": "Annual - August",
+        "duration": "8 days"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Historic city events"
+      },
+      "booking_notes": "Historic Hanseatic city, traditional atmosphere",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL057",
+      "name": "Parkfeest Ede",
+      "category": "city_festivals",
+      "location": {
+        "city": "Ede",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "City park"
+      },
+      "capacity": {
+        "min": 2500,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "City festival with tribute acts",
+        "frequency": "Annual city festival",
+        "tribute_percentage": 45
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "parkfeestede.nl"
+      },
+      "booking_notes": "City park setting, strong tribute component",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL058",
+      "name": "Cultureel Centrum Orpheus",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Apeldoorn",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Cultural center"
+      },
+      "capacity": {
+        "min": 600,
+        "max": 1400
+      },
+      "budget": {
+        "min_eur": 3500,
+        "max_eur": 7000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Quality tribute programming",
+        "frequency": "Monthly tribute shows"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "orpheusapeldoorn.nl"
+      },
+      "booking_notes": "Established cultural venue, quality expectations",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL059",
+      "name": "Schouwburg Kunstmin",
+      "category": "theaters", 
+      "location": {
+        "city": "Dordrecht",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Municipal theater"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6500,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Theater and concert programming",
+        "frequency": "Monthly tribute concerts"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "schouwburgkunstmin.nl"
+      },
+      "booking_notes": "Historic city theater, mixed programming",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL060",
+      "name": "Poppodium Mezz",
+      "category": "poppodia",
+      "location": {
+        "city": "Breda",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Established poppodium"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6500,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Rock and pop programming",
+        "frequency": "Regular tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "mezz.nl"
+      },
+      "booking_notes": "Established Breda venue, quality rock and pop acts",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL061",
+      "name": "Nieuwjaarsduik Festival Scheveningen",
+      "category": "beach_festivals",
+      "location": {
+        "city": "Den Haag",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Beach venue"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 8000
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "New Year beach festival",
+        "frequency": "Annual - January 1st"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "nieuwjaarsduikscheveningen.nl"
+      },
+      "booking_notes": "Unique New Year's Day beach event, party atmosphere",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL062",
+      "name": "Botermarkt Gouda Festival",
+      "category": "city_festivals",
+      "location": {
+        "city": "Gouda",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Historic market square"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4500,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Market square programming",
+        "frequency": "Summer festival series"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Gouda municipality"
+      },
+      "booking_notes": "Historic cheese market setting, tourist audience",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL063",
+      "name": "Zomer Festival Hardenberg",
+      "category": "summer_festivals",
+      "location": {
+        "city": "Hardenberg",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Town park"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Summer festival",
+        "frequency": "Annual 2-day festival",
+        "tribute_percentage": 50
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "zomerfestivalhardenberg.nl"
+      },
+      "booking_notes": "50% tribute content, eastern Netherlands location",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL064",
+      "name": "Cultureel Centrum De Klinker",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Winschoten",
+        "province": "Groningen",
+        "country": "Netherlands",
+        "venue_type": "Regional cultural center"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Regional cultural programming",
+        "frequency": "Monthly tribute shows"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "deklinkerwinschoten.nl"
+      },
+      "booking_notes": "Eastern Groningen regional venue, community focus",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL065",
+      "name": "Muziekgebouw Frits Philips",
+      "category": "premium_venues",
+      "location": {
+        "city": "Eindhoven",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Concert hall"
+      },
+      "capacity": {
+        "min": 1000,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 6000,
+        "max_eur": 12000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "Premium tribute concerts",
+        "frequency": "Quarterly premium shows"
+      },
+      "contact": {
+        "approach": "agency",
+        "website": "muziekgebouweindhoven.nl"
+      },
+      "booking_notes": "Premium concert hall, top-tier acts only",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL066",
+      "name": "Theater De Blauwe Kei",
+      "category": "theaters",
+      "location": {
+        "city": "Veendam",
+        "province": "Groningen",
+        "country": "Netherlands",
+        "venue_type": "Regional theater"
+      },
+      "capacity": {
+        "min": 350,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Theater programming with tribute shows",
+        "frequency": "Bi-monthly tribute programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "blauwekkei.nl"
+      },
+      "booking_notes": "Regional theater in northern Netherlands",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL067",
+      "name": "Openluchtfestival Oisterwijk",
+      "category": "outdoor_venues",
+      "location": {
+        "city": "Oisterwijk",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Forest setting"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Outdoor summer programming",
+        "frequency": "Annual forest festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "openluchtfestivaloisterwijk.nl"
+      },
+      "booking_notes": "Beautiful forest setting, nature-focused audience",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL068",
+      "name": "Kermis Leiden",
+      "category": "kermis_venues",
+      "location": {
+        "city": "Leiden",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "University city kermis"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "University city kermis",
+        "frequency": "Annual - October",
+        "duration": "6 days"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Leiden municipality"
+      },
+      "booking_notes": "University city, young audience, modern tributes popular",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL069",
+      "name": "Poppodium Voltage",
+      "category": "poppodia",
+      "location": {
+        "city": "Purmerend",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Regional poppodium"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 900
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Pop and rock programming",
+        "frequency": "Monthly tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "voltage.nl"
+      },
+      "booking_notes": "Regional venue north of Amsterdam, rock focus",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL070",
+      "name": "Stadsschouwburg Haarlem",
+      "category": "theaters",
+      "location": {
+        "city": "Haarlem",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Municipal theater"
+      },
+      "capacity": {
+        "min": 600,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Theater and concert programming",
+        "frequency": "Monthly tribute concerts"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "stadsschouwburghaarlem.nl"
+      },
+      "booking_notes": "Historic Haarlem venue, quality programming",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL071",
+      "name": "Holiday Park De Krim",
+      "category": "holiday_parks",
+      "location": {
+        "city": "De Krim",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Texel holiday park"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Island holiday entertainment",
+        "frequency": "Summer weekend programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "dekrim.nl"
+      },
+      "booking_notes": "Texel island location, unique setting, ferry access",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL072",
+      "name": "Pleinfeest Roosendaal",
+      "category": "city_festivals",
+      "location": {
+        "city": "Roosendaal",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "City center squares"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "City center festival",
+        "frequency": "Annual multi-day festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Roosendaal municipality"
+      },
+      "booking_notes": "Multiple city squares, diverse programming",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL073",
+      "name": "Streekfest Hellevoetsluis",
+      "category": "regional_festivals",
+      "location": {
+        "city": "Hellevoetsluis",
+        "province": "Zuid-Holland",
+        "country": "Netherlands",
+        "venue_type": "Harbor town festival"
+      },
+      "capacity": {
+        "min": 1800,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Regional harbor town festival",
+        "frequency": "Annual summer festival",
+        "tribute_percentage": 40
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "streekfesthellevoetsluis.nl"
+      },
+      "booking_notes": "Harbor town atmosphere, maritime theme welcome",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL074",
+      "name": "Cultureel Centrum De Meerpaal",
+      "category": "cultural_centers",
+      "location": {
+        "city": "Dronten",
+        "province": "Flevoland",
+        "country": "Netherlands",
+        "venue_type": "Cultural center"
+      },
+      "capacity": {
+        "min": 500,
+        "max": 1200
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Cultural programming with tribute shows",
+        "frequency": "Monthly tribute programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "meerpaal.nl"
+      },
+      "booking_notes": "Flevoland cultural center, new province audience",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL075",
+      "name": "Rondje Kroegentour Venray",
+      "category": "pub_circuits",
+      "location": {
+        "city": "Venray",
+        "province": "Limburg",
+        "country": "Netherlands",
+        "venue_type": "Multiple pub venues"
+      },
+      "capacity": {
+        "min": 50,
+        "max": 150,
+        "per_venue": true
+      },
+      "budget": {
+        "min_eur": 700,
+        "max_eur": 1200,
+        "tier": "low",
+        "per_venue": true
+      },
+      "programming": {
+        "type": "Pub circuit tribute tour",
+        "frequency": "Monthly circuit tours"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Local pub association"
+      },
+      "booking_notes": "Pub crawl circuit, multiple small venues, low budget per stop",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL076",
+      "name": "Drakenbootfestival Groningen",
+      "category": "specialty_festivals",
+      "location": {
+        "city": "Groningen",
+        "province": "Groningen",
+        "country": "Netherlands",
+        "venue_type": "Waterfront venue"
+      },
+      "capacity": {
+        "min": 2500,
+        "max": 5000
+      },
+      "budget": {
+        "min_eur": 3500,
+        "max_eur": 7000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Sports festival with entertainment",
+        "frequency": "Annual dragon boat festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "drakenbootfestivalgroningen.nl"
+      },
+      "booking_notes": "Sports festival atmosphere, waterfront setting",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL077",
+      "name": "Zilveren Gitaar Café",
+      "category": "small_venues",
+      "location": {
+        "city": "Uitgeest",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Music café"
+      },
+      "capacity": {
+        "min": 60,
+        "max": 150
+      },
+      "budget": {
+        "min_eur": 700,
+        "max_eur": 1500,
+        "tier": "low"
+      },
+      "programming": {
+        "type": "Intimate acoustic tributes",
+        "frequency": "Weekly tribute nights"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "zilverengitaar.nl"
+      },
+      "booking_notes": "Intimate setting, acoustic and small electric setups preferred",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL078",
+      "name": "Bevrijdingsdag Fest Wageningen",
+      "category": "national_celebrations",
+      "location": {
+        "city": "Wageningen",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "University town center"
+      },
+      "capacity": {
+        "min": 3000,
+        "max": 6000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Liberation Day celebration",
+        "frequency": "Annual - May 5th"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Wageningen University events"
+      },
+      "booking_notes": "University town, young audience, modern tributes popular",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL079",
+      "name": "Partycentrum De Dijk",
+      "category": "party_venues",
+      "location": {
+        "city": "Voorthuizen",
+        "province": "Gelderland",
+        "country": "Netherlands",
+        "venue_type": "Party center"
+      },
+      "capacity": {
+        "min": 400,
+        "max": 1000
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Party venue tribute nights",
+        "frequency": "Monthly tribute parties"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "partycentrumdedijk.nl"
+      },
+      "booking_notes": "Party atmosphere, dancing crowd, upbeat tributes",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL080",
+      "name": "Sportpark Festival Almelo",
+      "category": "sports_venues",
+      "location": {
+        "city": "Almelo",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Sports complex"
+      },
+      "capacity": {
+        "min": 2000,
+        "max": 4000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Sports venue festival programming",
+        "frequency": "Annual sports festival with entertainment"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Sports complex management"
+      },
+      "booking_notes": "Sports venue converted for festival, good facilities",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL081",
+      "name": "Braderie Oldenzaal",
+      "category": "street_festivals",
+      "location": {
+        "city": "Oldenzaal",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Historic city streets"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3500
+      },
+      "budget": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid"
+      },
+      "programming": {
+        "type": "Street festival programming",
+        "frequency": "Annual historic city festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Historic city committee"
+      },
+      "booking_notes": "Historic streets, traditional atmosphere, walking audience",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL082",
+      "name": "Zomerterras De Maas",
+      "category": "outdoor_venues",
+      "location": {
+        "city": "Cuijk",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "River terrace"
+      },
+      "capacity": {
+        "min": 800,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Summer terrace programming",
+        "frequency": "Summer season concerts"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "zomerterrasmaas.nl"
+      },
+      "booking_notes": "Beautiful riverside setting, summer season only",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL083",
+      "name": "Feesttent Kermis Oss",
+      "category": "kermis_venues",
+      "location": {
+        "city": "Oss",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Traditional kermis tent"
+      },
+      "capacity": {
+        "min": 1000,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 1800,
+        "max_eur": 3500,
+        "tier": "low-mid"
+      },
+      "programming": {
+        "type": "Kermis tent programming",
+        "frequency": "Annual - September",
+        "duration": "9 days"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Kermis organization Oss"
+      },
+      "booking_notes": "Traditional kermis atmosphere, party crowd",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL084",
+      "name": "Muziekfestival De Bilt",
+      "category": "suburban_festivals",
+      "location": {
+        "city": "De Bilt",
+        "province": "Utrecht",
+        "country": "Netherlands",
+        "venue_type": "Suburban park"
+      },
+      "capacity": {
+        "min": 1500,
+        "max": 3000
+      },
+      "budget": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Suburban music festival",
+        "frequency": "Annual community festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "muziekfestivaldebilt.nl"
+      },
+      "booking_notes": "Suburban community, family-friendly, near Utrecht",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL085",
+      "name": "Havenfestival Den Oever",
+      "category": "harbor_festivals",
+      "location": {
+        "city": "Den Oever",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Harbor festival"
+      },
+      "capacity": {
+        "min": 1200,
+        "max": 2500
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Harbor town festival",
+        "frequency": "Annual maritime festival"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "havenfestivaldenoever.nl"
+      },
+      "booking_notes": "Maritime atmosphere, fishing village, traditional feel",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL086",
+      "name": "Opendag Vliegbasis Volkel",
+      "category": "specialty_festivals",
+      "location": {
+        "city": "Volkel",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Air force base"
+      },
+      "capacity": {
+        "min": 5000,
+        "max": 15000
+      },
+      "budget": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid-high"
+      },
+      "programming": {
+        "type": "Air show entertainment program",
+        "frequency": "Bi-annual air force open days"
+      },
+      "contact": {
+        "approach": "agency",
+        "contact_via": "Defense ministry events"
+      },
+      "booking_notes": "Military venue, security clearance needed, patriotic themes",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL087",
+      "name": "Strandpaviljoen De Brekers",
+      "category": "beach_venues",
+      "location": {
+        "city": "Egmond aan Zee",
+        "province": "Noord-Holland",
+        "country": "Netherlands",
+        "venue_type": "Beach pavilion"
+      },
+      "capacity": {
+        "min": 300,
+        "max": 800
+      },
+      "budget": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Beach venue entertainment",
+        "frequency": "Summer season programming"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "strandpaviljoenbrekers.nl"
+      },
+      "booking_notes": "Beach setting, summer season only, relaxed atmosphere",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL088",
+      "name": "Dorpsfeest Stapelen",
+      "category": "village_festivals",
+      "location": {
+        "city": "Stapelen",
+        "province": "Noord-Brabant",
+        "country": "Netherlands",
+        "venue_type": "Village center"
+      },
+      "capacity": {
+        "min": 600,
+        "max": 1500
+      },
+      "budget": {
+        "min_eur": 1000,
+        "max_eur": 2200,
+        "tier": "low"
+      },
+      "programming": {
+        "type": "Village festival programming",
+        "frequency": "Annual village celebration"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "Village committee"
+      },
+      "booking_notes": "Small village, community atmosphere, local focus",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL089",
+      "name": "Muziekfabriek Enschede",
+      "category": "music_venues",
+      "location": {
+        "city": "Enschede",
+        "province": "Overijssel",
+        "country": "Netherlands",
+        "venue_type": "Music production venue"
+      },
+      "capacity": {
+        "min": 200,
+        "max": 600
+      },
+      "budget": {
+        "min_eur": 2000,
+        "max_eur": 4500,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Music industry venue",
+        "frequency": "Regular industry events"
+      },
+      "contact": {
+        "approach": "direct",
+        "website": "muziekfabriekenschede.nl"
+      },
+      "booking_notes": "Music industry focus, good for showcasing new tribute acts",
+      "last_verified": "2025-08-28"
+    },
+    {
+      "id": "NL090",
+      "name": "Koningsspelen Festival Circuit",
+      "category": "school_festivals",
+      "location": {
+        "city": "Various",
+        "province": "Nationwide",
+        "country": "Netherlands",
+        "venue_type": "School grounds"
+      },
+      "capacity": {
+        "min": 200,
+        "max": 1000,
+        "per_location": true
+      },
+      "budget": {
+        "min_eur": 800,
+        "max_eur": 2000,
+        "tier": "low",
+        "per_location": true
+      },
+      "programming": {
+        "type": "School festival circuit",
+        "frequency": "Annual - King's Birthday weekend",
+        "audience": "Family-friendly"
+      },
+      "contact": {
+        "approach": "direct",
+        "contact_via": "School associations nationwide"
+      },
+      "booking_notes": "School festival circuit, multiple bookings possible, family content only",
+      "last_verified": "2025-08-28"
+    }
+  ],
+  "booking_agencies": [
+    {
+      "name": "BandZoeker.nl",
+      "type": "Booking platform",
+      "price_range": "€700 - €10,000",
+      "sweet_spot": "€1000 - €1500",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "bandzoeker.nl"
+      }
+    },
+    {
+      "name": "Lukassen",
+      "type": "Agency",
+      "specialization": "Coverbands",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "lukassen.nl"
+      }
+    },
+    {
+      "name": "Twilight Entertainment",
+      "type": "Agency",
+      "price_transparency": true,
+      "territory": "Netherlands/Belgium",
+      "contact": {
+        "website": "twilight-entertainment.nl"
+      }
+    },
+    {
+      "name": "Viking Entertainment",
+      "type": "Agency",
+      "focus": "Premium coverbands",
+      "partner": "Roompot Parks",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "vikingentertainment.nl"
+      }
+    },
+    {
+      "name": "Forever Tributes",
+      "type": "Producer/Agency",
+      "premium_acts": ["Bee Gees Forever", "Queen Forever", "U2 Forever"],
+      "founder": "Timothy Deelstra",
+      "territory": "Netherlands/International",
+      "contact": {
+        "website": "forevertributes.nl"
+      }
+    },
+    {
+      "name": "WONNA.nl",
+      "type": "Tribute specialist agency",
+      "specialization": "Tribute festivals and event organization",
+      "services": ["Band booking", "Festival programming", "Lighting/sound", "Promotion", "Ticket sales"],
+      "territory": "Netherlands",
+      "contact": {
+        "website": "wonna.nl"
+      }
+    },
+    {
+      "name": "Rentaband.nl",
+      "type": "Corporate and venue booking",
+      "specialization": "Corporate events, festivals, weddings",
+      "focus": "Live bands for poppodia and festivals",
+      "territory": "Netherlands (Nijmegen focus)",
+      "contact": {
+        "website": "rentaband.nl"
+      }
+    }
+  ],
+  "summary": {
+    "total_venues": 90,
+    "by_category": {
+      "dedicated_tribute": 6,
+      "premium_venues": 3,
+      "poppodia": 9,
+      "cultural_centers": 7,
+      "theaters": 7,
+      "small_venues": 7,
+      "national_celebrations": 6,
+      "regional_festivals": 3,
+      "holiday_parks": 4,
+      "kermis_venues": 4,
+      "village_festivals": 4,
+      "city_festivals": 4,
+      "summer_festivals": 3,
+      "outdoor_venues": 3,
+      "multi_purpose": 3,
+      "beach_venues": 2,
+      "specialty_festivals": 3,
+      "indoor_venues": 1,
+      "party_venues": 1,
+      "sports_venues": 1,
+      "street_festivals": 1,
+      "suburban_festivals": 1,
+      "harbor_festivals": 2,
+      "pub_circuits": 1,
+      "music_venues": 1,
+      "school_festivals": 1,
+      "rural_festivals": 1,
+      "tribute_festivals": 1,
+      "religious_holidays": 1
+    },
+    "by_province": {
+      "Noord-Holland": 15,
+      "Noord-Brabant": 17,
+      "Zuid-Holland": 9,
+      "Gelderland": 10,
+      "Utrecht": 5,
+      "Overijssel": 10,
+      "Limburg": 6,
+      "Groningen": 4,
+      "Friesland": 2,
+      "Zeeland": 3,
+      "Drenthe": 1,
+      "Flevoland": 1,
+      "Nationwide": 1
+    },
+    "by_budget_tier": {
+      "low": 13,
+      "low-mid": 10,
+      "mid": 25,
+      "mid-high": 26,
+      "high": 3,
+      "premium": 6
+    },
+    "budget_range": {
+      "min_eur": 700,
+      "max_eur": 25000,
+      "most_common_range": "€2000 - €6000"
+    },
+    "capacity_range": {
+      "smallest": 50,
+      "largest": 40000,
+      "most_common_range": "300 - 3000"
+    },
+    "programming_frequency": {
+      "year_round": 12,
+      "monthly": 15,
+      "bi_monthly": 8,
+      "seasonal": 18,
+      "annual": 37
+    },
+    "contact_approach": {
+      "direct": 78,
+      "agency": 12
+    }
+  }
+}

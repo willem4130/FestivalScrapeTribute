@@ -1,0 +1,517 @@
+{
+  "metadata": {
+    "research_date": "2025-01-28",
+    "source": "Manual web research",
+    "focus": "Netherlands lower-budget venues and festivals"
+  },
+  "discoveries": [
+    {
+      "id": "MR001",
+      "name": "Tributeparty Nijmegen",
+      "location": {
+        "city": "Nijmegen",
+        "country": "Netherlands",
+        "venue": "Park Brakkenstein"
+      },
+      "dates": {
+        "2025": "TBD",
+        "frequency": "Annual",
+        "duration": "2 days"
+      },
+      "budget_estimate": {
+        "min_eur": 8000,
+        "max_eur": 15000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "description": "Best tribute bands from across Europe"
+      },
+      "contact": {
+        "website": "tributeparty.nl"
+      },
+      "notes": "Two-day event with European tribute bands"
+    },
+    {
+      "id": "MR002",
+      "name": "Tribute Weekend Udenhout",
+      "location": {
+        "city": "Udenhout",
+        "country": "Netherlands",
+        "venue": "Theaterplaats"
+      },
+      "dates": {
+        "2025": "Last weekend of June",
+        "frequency": "Annual",
+        "duration": "4 evenings"
+      },
+      "budget_estimate": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "recent_acts": ["Treasure (Bruno Mars)", "Mr. Jones & Just in Case (Tom Jones)", "Guus Meeuwis Tribute Band"]
+      },
+      "contact": {
+        "website": "tribute-udenhout.nl"
+      },
+      "notes": "4-evening festival, best tribute bands of Netherlands"
+    },
+    {
+      "id": "MR003",
+      "name": "The Tribute - Live in Concert",
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "venue": "Ziggo Dome"
+      },
+      "dates": {
+        "2025": "April 17-19, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 15000,
+        "max_eur": 25000,
+        "tier": "premium"
+      },
+      "programming": {
+        "type": "100% tribute",
+        "description": "Following TV show Battle of the Bands season 4"
+      },
+      "contact": {
+        "website": "ziggodome.nl"
+      },
+      "notes": "Major venue, TV show tie-in"
+    },
+    {
+      "id": "MR004",
+      "name": "Koningsdag Festivals",
+      "location": {
+        "city": "Multiple cities",
+        "country": "Netherlands",
+        "venue": "Various"
+      },
+      "dates": {
+        "2025": "April 26, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 1000,
+        "max_eur": 3000,
+        "tier": "low",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with cover/tribute bands",
+        "typical_acts": ["Round About Now", "ReMixx", "Act on Demand"]
+      },
+      "booking_info": {
+        "platforms": ["bandzoeker.nl", "lukassen.nl"]
+      },
+      "notes": "Multiple city celebrations, lower budget per band"
+    },
+    {
+      "id": "MR005",
+      "name": "Bevrijdingsfestival Utrecht",
+      "location": {
+        "city": "Utrecht",
+        "country": "Netherlands",
+        "venue": "Park Transwijk"
+      },
+      "dates": {
+        "2025": "May 5, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed programming with tributes"
+      },
+      "contact": {
+        "website": "bevrijdingsfestivalutrecht.nl"
+      },
+      "notes": "Free admission, government subsidized"
+    },
+    {
+      "id": "MR006",
+      "name": "Bevrijdingsfestival Zeeland",
+      "location": {
+        "city": "Vlissingen",
+        "country": "Netherlands",
+        "venue": "Bellamy Park"
+      },
+      "dates": {
+        "2025": "May 5, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with coverbands",
+        "scheduled_acts_2025": ["No Exit (15:30)", "The Dutch-Men (18:30)"]
+      },
+      "contact": {
+        "website": "bevrijdingsfestivalzeeland.nl"
+      },
+      "notes": "Specific coverband slots scheduled"
+    },
+    {
+      "id": "MR007",
+      "name": "Bevrijdingsfestival Den Haag",
+      "location": {
+        "city": "Den Haag",
+        "country": "Netherlands",
+        "venue": "Malieveld"
+      },
+      "dates": {
+        "2025": "May 5, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with strong coverband presence",
+        "recent_acts": ["Totally Spice (Spice Girls)", "Golden Earring Undercover"]
+      },
+      "contact": {
+        "website": "bevrijdingsfestivaldenhaag.nl"
+      },
+      "notes": "Features new talent and established coverbands"
+    },
+    {
+      "id": "MR008",
+      "name": "538 Koningsdag Festival",
+      "location": {
+        "city": "Breda",
+        "country": "Netherlands",
+        "venue": "Chasséveld"
+      },
+      "dates": {
+        "2025": "April 26, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid"
+      },
+      "programming": {
+        "type": "Mixed mainstream with tributes"
+      },
+      "contact": {
+        "partner": "Radio 538"
+      },
+      "notes": "Major radio station partnership"
+    },
+    {
+      "id": "MR009",
+      "name": "MUSEST at Tributeland",
+      "location": {
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "venue": "Tributeland"
+      },
+      "dates": {
+        "2025": "November 23, 2025",
+        "frequency": "Regular tribute nights"
+      },
+      "budget_estimate": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Dedicated tribute venue",
+        "scheduled_acts": ["MUSEST (Muse tribute)"]
+      },
+      "notes": "Regular tribute programming venue"
+    },
+    {
+      "id": "MR010",
+      "name": "Bevrijdingsfestival Overijssel",
+      "location": {
+        "city": "Zwolle",
+        "country": "Netherlands",
+        "venue": "Park de Wezenlanden"
+      },
+      "dates": {
+        "2025": "May 5, 2025",
+        "frequency": "Annual"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with coverbands",
+        "stage": "Podium Hanzestrohm"
+      },
+      "contact": {
+        "website": "bevrijdingsfestivaloverijssel.nl"
+      },
+      "notes": "Multiple stages including dedicated coverband stage"
+    },
+    {
+      "id": "MR011",
+      "name": "013 Poppodium",
+      "location": {
+        "city": "Tilburg",
+        "country": "Netherlands",
+        "venue": "013 venue complex"
+      },
+      "dates": {
+        "frequency": "Year-round programming"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 8000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with regular tribute slots",
+        "description": "Live concerts, dance, club evenings, non-pop programming"
+      },
+      "contact": {
+        "website": "013.nl"
+      },
+      "notes": "Major poppodium with activities for beginning musicians"
+    },
+    {
+      "id": "MR012",
+      "name": "Poppodium De Pit",
+      "location": {
+        "city": "Zeeuws-Vlaanderen",
+        "country": "Netherlands",
+        "venue": "Main pop venue region"
+      },
+      "dates": {
+        "2025": "Multiple dates",
+        "frequency": "Regular programming"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Regular tribute programming",
+        "scheduled_acts_2025": ["Thin White Duke (David Bowie)", "Pink Floyd tribute (50 years Wish You Were Here)"]
+      },
+      "contact": {
+        "website": "poppodiumdepit.nl"
+      },
+      "notes": "Main pop venue of Zeeuws-Vlaanderen region"
+    },
+    {
+      "id": "MR013",
+      "name": "Doornroosje",
+      "location": {
+        "city": "Nijmegen",
+        "country": "Netherlands",
+        "venue": "Main poppodium Nijmegen"
+      },
+      "dates": {
+        "frequency": "Year-round programming"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 7000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Mixed with tribute opportunities",
+        "genres": ["pop", "rock", "hip hop", "techno", "metal", "jazz"]
+      },
+      "contact": {
+        "website": "doornroosje.nl"
+      },
+      "notes": "Major venue hosting diverse live shows"
+    },
+    {
+      "id": "MR014",
+      "name": "EKKO",
+      "location": {
+        "city": "Utrecht",
+        "country": "Netherlands",
+        "venue": "Central Utrecht venue"
+      },
+      "dates": {
+        "frequency": "Regular concerts and club nights"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Intimate venue with tribute potential",
+        "description": "Concerts and club nights"
+      },
+      "contact": {
+        "website": "ekko.nl"
+      },
+      "notes": "Intimate central Utrecht venue"
+    },
+    {
+      "id": "MR015",
+      "name": "Paradiso",
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "venue": "Historic church venue"
+      },
+      "dates": {
+        "frequency": "Year-round programming"
+      },
+      "budget_estimate": {
+        "min_eur": 5000,
+        "max_eur": 12000,
+        "tier": "high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Premium venue with occasional tribute shows",
+        "description": "Historic venue with diverse programming"
+      },
+      "contact": {
+        "website": "paradiso.nl"
+      },
+      "notes": "Iconic Amsterdam venue, higher budget tier"
+    },
+    {
+      "id": "MR016",
+      "name": "The Hits Coverband Circuit",
+      "location": {
+        "city": "Various",
+        "country": "Netherlands",
+        "venue": "Dorpsfeesten, Kermis, Straatfestivals"
+      },
+      "dates": {
+        "frequency": "Summer season circuit"
+      },
+      "budget_estimate": {
+        "min_eur": 700,
+        "max_eur": 1500,
+        "tier": "low",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Village festivals and street festivals",
+        "description": "Local community events, kermis, dorpsfeesten"
+      },
+      "booking_info": {
+        "example_band": "Coverband The Hits"
+      },
+      "notes": "Lowest budget tier - village and street festivals"
+    }
+  ],
+  "booking_agencies": [
+    {
+      "name": "BandZoeker.nl",
+      "type": "Booking platform",
+      "price_range": "€700 - €10,000",
+      "sweet_spot": "€1000 - €1500",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "bandzoeker.nl"
+      }
+    },
+    {
+      "name": "Lukassen",
+      "type": "Agency",
+      "specialization": "Coverbands",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "lukassen.nl"
+      }
+    },
+    {
+      "name": "Twilight Entertainment",
+      "type": "Agency",
+      "price_transparency": true,
+      "territory": "Netherlands/Belgium",
+      "contact": {
+        "website": "twilight-entertainment.nl"
+      }
+    },
+    {
+      "name": "Viking Entertainment",
+      "type": "Agency",
+      "focus": "Premium coverbands",
+      "partner": "Roompot Parks",
+      "territory": "Netherlands",
+      "contact": {
+        "website": "vikingentertainment.nl"
+      }
+    },
+    {
+      "name": "Forever Tributes",
+      "type": "Producer/Agency",
+      "premium_acts": ["Bee Gees Forever", "Queen Forever", "U2 Forever"],
+      "founder": "Timothy Deelstra",
+      "territory": "Netherlands/International",
+      "contact": {
+        "website": "forevertributes.nl"
+      }
+    },
+    {
+      "name": "WONNA.nl",
+      "type": "Tribute specialist agency",
+      "specialization": "Tribute festivals and event organization",
+      "services": ["Band booking", "Festival programming", "Lighting/sound", "Promotion", "Ticket sales"],
+      "territory": "Netherlands",
+      "contact": {
+        "website": "wonna.nl"
+      }
+    },
+    {
+      "name": "Rentaband.nl",
+      "type": "Corporate and venue booking",
+      "specialization": "Corporate events, festivals, weddings",
+      "focus": "Live bands for poppodia and festivals",
+      "territory": "Netherlands (Nijmegen focus)",
+      "contact": {
+        "website": "rentaband.nl"
+      }
+    }
+  ],
+  "market_insights": {
+    "pricing_structure": {
+      "low_tier": "€700 - €1500 (small venues, local festivals)",
+      "mid_tier": "€1500 - €3000 (regional festivals, corporate)",
+      "high_tier": "€3000 - €6000 (major festivals, premium venues)",
+      "premium": "€6000+ (arena shows, TV events)"
+    },
+    "performance_format": {
+      "standard": "3-4 sets of 45 minutes",
+      "festival": "60-90 minute slots",
+      "corporate": "2-3 hours with breaks"
+    },
+    "seasonal_patterns": {
+      "april_may": "Koningsdag and Bevrijdingsfestival peak",
+      "june_august": "Summer festival season",
+      "december": "Corporate year-end events"
+    }
+  }
+}

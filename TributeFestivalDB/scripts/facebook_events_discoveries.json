@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "source": "Facebook Events Scraper via Apify",
+    "discovery_date": "2025-01-28",
+    "search_queries": ["tribute band Netherlands", "coverband Nederland", "tribute festival Holland"],
+    "total_found": 17
+  },
+  "discoveries": [
+    {
+      "id": "FB001",
+      "name": "Het Dok, de Dijk Tributeband naar The Pocket",
+      "location": {
+        "city": "Katwijk",
+        "country": "Netherlands",
+        "venue": "Café The Pocket"
+      },
+      "dates": {
+        "2025": "2025-12-07T15:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 1000,
+        "max_eur": 2500,
+        "tier": "low",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Het Dok (de Dijk tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/962352466004075/"
+      },
+      "notes": "Small venue, tribute to Dutch band de Dijk"
+    },
+    {
+      "id": "FB002", 
+      "name": "Gary Moore Tribute Band at Gelderlandfabriek",
+      "location": {
+        "city": "Weert",
+        "country": "Netherlands",
+        "venue": "de Gelderlandfabriek"
+      },
+      "dates": {
+        "2026": "2026-02-06T19:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Gary Moore Tribute Band NL"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1960984921408032/"
+      },
+      "notes": "Guitar legend tribute, established venue"
+    },
+    {
+      "id": "FB003",
+      "name": "Rory Gallagher Tribute Band - Netherlands Tour",
+      "location": {
+        "city": "Hengelo",
+        "country": "Netherlands",
+        "venue": "Various venues"
+      },
+      "dates": {
+        "2025": "2025-11-12T23:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 2500,
+        "max_eur": 5000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute tour",
+        "acts": ["Innes Sibun - Guitarist (Rory Gallagher tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/636533576203129/"
+      },
+      "notes": "Multi-venue tour, professional guitarist"
+    },
+    {
+      "id": "FB004",
+      "name": "Betty's Blue Hearts (Beth Hart Tribute) at Cafe Jaxx",
+      "location": {
+        "city": "Roosendaal", 
+        "country": "Netherlands",
+        "venue": "Café Jaxx"
+      },
+      "dates": {
+        "2025": "2025-05-24T19:30:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Cover/tribute band",
+        "acts": ["Betty's Blue Hearts (Beth Hart tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1376443026834953/"
+      },
+      "notes": "Female vocalist tribute, blues/rock style"
+    },
+    {
+      "id": "FB005",
+      "name": "Depeche Mode Tribute - Effenaar Eindhoven",
+      "location": {
+        "city": "Eindhoven",
+        "country": "Netherlands", 
+        "venue": "Effenaar"
+      },
+      "dates": {
+        "2025": "2025-10-17T18:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 5000,
+        "max_eur": 10000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1201175531290646/"
+      },
+      "notes": "Major venue Effenaar, established tribute act"
+    },
+    {
+      "id": "FB006",
+      "name": "Tribute Concert to Mitropanos & Alexiou (Maastricht)",
+      "location": {
+        "city": "Maastricht",
+        "country": "Netherlands",
+        "venue": "Magisch Theatertje"
+      },
+      "dates": {
+        "2025": "2025-11-08T19:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute concert",
+        "acts": ["MyGreek Events tribute"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/4076013455956803/"
+      },
+      "notes": "Greek music tribute, cultural venue"
+    },
+    {
+      "id": "FB007",
+      "name": "Tribute Concert to Mitropanos & Alexiou (Amsterdam)",
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "venue": "Cinetol"
+      },
+      "dates": {
+        "2026": "2026-01-17T19:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute concert",
+        "acts": ["MyGreek Events tribute"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/2115360582297118/"
+      },
+      "notes": "Amsterdam venue, cultural programming"
+    },
+    {
+      "id": "FB008",
+      "name": "Candlelight: Tribute aan Adele",
+      "location": {
+        "city": "Enschede",
+        "country": "Netherlands",
+        "venue": "De Kleine Willem"
+      },
+      "dates": {
+        "2025": "2025-09-05T18:45:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 1500,
+        "max_eur": 3000,
+        "tier": "low-mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute concert",
+        "acts": ["Adele tribute by candlelight"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1329705391907567/"
+      },
+      "notes": "Intimate candlelight tribute format"
+    },
+    {
+      "id": "FB009",
+      "name": "Depeche Mood + Curtis Tribute",
+      "location": {
+        "city": "Hoofddorp",
+        "country": "Netherlands",
+        "venue": "Cpunt"
+      },
+      "dates": {
+        "2025": "2025-11-15T18:30:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Double tribute",
+        "acts": ["Depeche Mood (Depeche Mode)", "Curtis (Joy Division)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1348607756360752/"
+      },
+      "notes": "Poppodium venue, double tribute night"
+    },
+    {
+      "id": "FB010",
+      "name": "Depeche Mode Tribute - Grounds Rotterdam",
+      "location": {
+        "city": "Rotterdam",
+        "country": "Netherlands",
+        "venue": "Podium Grounds"
+      },
+      "dates": {
+        "2025": "2025-10-18T18:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/24023671903959994/"
+      },
+      "notes": "Rotterdam venue, touring tribute act"
+    },
+    {
+      "id": "FB011",
+      "name": "Taylor Swift Tribute Band - Love Story",
+      "location": {
+        "city": "Deurne",
+        "country": "Netherlands",
+        "venue": "Cultuurcentrum Deurne"
+      },
+      "dates": {
+        "2026": "2026-02-06T20:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Love Story (Taylor Swift tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/692654873725892/"
+      },
+      "notes": "Cultural center, popular tribute act"
+    },
+    {
+      "id": "FB012",
+      "name": "Depeche Mode Tribute - Bitterzoet Amsterdam",
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "venue": "Bitterzoet"
+      },
+      "dates": {
+        "2025": "2025-10-15T18:00:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 4000,
+        "max_eur": 8000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["Petch Mode (Depeche Mode tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/2179355202561311/"
+      },
+      "notes": "Amsterdam club venue, established act"
+    },
+    {
+      "id": "FB013",
+      "name": "One After 909 – A Tribute to The Beatles",
+      "location": {
+        "city": "Dongen",
+        "country": "Netherlands",
+        "venue": "Podium De Cammeleur"
+      },
+      "dates": {
+        "2025": "2025-10-03T18:15:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 2000,
+        "max_eur": 4000,
+        "tier": "mid",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute band",
+        "acts": ["One After 909 (Beatles tribute)"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1902374247185308/"
+      },
+      "notes": "Beatles tribute, podium venue"
+    },
+    {
+      "id": "FB014",
+      "name": "MBSOV-ACTIE: Tribute to AC/DC",
+      "location": {
+        "city": "Den Helder",
+        "country": "Netherlands",
+        "venue": "Schouwburg De Kampanje"
+      },
+      "dates": {
+        "2026": "2026-03-20T19:15:00.000Z"
+      },
+      "budget_estimate": {
+        "min_eur": 3000,
+        "max_eur": 6000,
+        "tier": "mid-high",
+        "per_band": true
+      },
+      "programming": {
+        "type": "Tribute concert",
+        "acts": ["AC/DC tribute"]
+      },
+      "contact": {
+        "facebook_url": "https://www.facebook.com/events/1100737981864719/"
+      },
+      "notes": "Theater venue, standing concert format"
+    }
+  ],
+  "additional_non_nl_events": [
+    {
+      "id": "FB015",
+      "name": "SaD European Metallica Tribute Live @ Irish House",
+      "location": {
+        "city": "Kaiserslautern",
+        "country": "Germany",
+        "venue": "Irish House Kaiserslautern"
+      },
+      "dates": {
+        "2025": "2025-10-25T17:00:00.000Z"
+      },
+      "notes": "German venue, international tribute circuit"
+    }
+  ]
+}

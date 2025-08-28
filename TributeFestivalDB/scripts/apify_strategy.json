@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "strategy_date": "2025-01-28",
+    "budget_total": "$20 USD",
+    "target": "Add 100+ new venues/festivals to reach 300+ total"
+  },
+  "selected_actors": [
+    {
+      "name": "Facebook Events Scraper",
+      "id": "apify/facebook-events-scraper",
+      "cost_structure": {
+        "actor_start": "$0.006",
+        "per_event": "$0.013",
+        "estimated_cost_100_events": "$1.31"
+      },
+      "target_searches": [
+        "tribute band Netherlands",
+        "coverband Netherlands",
+        "tribute festival Nederland",
+        "cover band evenement",
+        "tribute concerts Holland"
+      ],
+      "budget_allocation": "$3.00",
+      "expected_results": "50-80 Netherlands events"
+    },
+    {
+      "name": "Facebook Events Lite PPR",
+      "id": "danek/facebook-events-lite-ppr", 
+      "cost_structure": {
+        "per_1000_events": "$10.00",
+        "per_100_events": "$1.00"
+      },
+      "target_searches": [
+        "tribute Germany",
+        "coverband Belgium", 
+        "tribute France"
+      ],
+      "budget_allocation": "$2.00",
+      "expected_results": "100-200 international events"
+    },
+    {
+      "name": "Google Maps Scraper",
+      "id": "compass/crawler-google-places",
+      "cost_structure": {
+        "actor_start": "$0.007",
+        "per_place": "$0.004",
+        "estimated_cost_100_places": "$0.41"
+      },
+      "target_searches": [
+        "music venues Netherlands",
+        "event venues Netherlands", 
+        "theaters Netherlands",
+        "poppodia Netherlands",
+        "festival venues Belgium"
+      ],
+      "budget_allocation": "$5.00", 
+      "expected_results": "200-400 venue contacts"
+    },
+    {
+      "name": "Bandsintown Scraper",
+      "id": "lexis-solutions/bandsintown-scraper",
+      "cost_structure": {
+        "per_1000_events": "$1.90",
+        "per_100_events": "$0.19"
+      },
+      "target_searches": [
+        "tribute bands Germany",
+        "cover bands UK",
+        "tribute concerts Europe"
+      ],
+      "budget_allocation": "$8.00",
+      "expected_results": "1000+ music events"
+    },
+    {
+      "name": "RAG Web Browser (verification)",
+      "id": "apify/rag-web-browser",
+      "cost_structure": {
+        "per_query": "$0.01-0.05"
+      },
+      "purpose": "Verify top 40 discoveries",
+      "budget_allocation": "$2.00",
+      "expected_results": "Validated venue data"
+    }
+  ],
+  "execution_plan": {
+    "phase_1": {
+      "name": "Netherlands Facebook Events",
+      "actor": "apify/facebook-events-scraper",
+      "budget": "$3.00",
+      "queries": [
+        {
+          "search": "tribute band",
+          "location": "Netherlands",
+          "date_range": "2025-01-01 to 2025-12-31"
+        },
+        {
+          "search": "coverband", 
+          "location": "Netherlands",
+          "date_range": "2025-01-01 to 2025-12-31"
+        }
+      ]
+    },
+    "phase_2": {
+      "name": "International Events Lite",
+      "actor": "danek/facebook-events-lite-ppr",
+      "budget": "$2.00",
+      "queries": [
+        "tribute band Germany",
+        "coverband Belgium"
+      ]
+    },
+    "phase_3": {
+      "name": "Venue Discovery",
+      "actor": "compass/crawler-google-places", 
+      "budget": "$5.00",
+      "queries": [
+        {
+          "search": "music venue",
+          "location": "Netherlands",
+          "category": "Entertainment"
+        },
+        {
+          "search": "event venue",
+          "location": "Netherlands", 
+          "category": "Event Planning"
+        }
+      ]
+    },
+    "phase_4": {
+      "name": "Bandsintown Discovery",
+      "actor": "lexis-solutions/bandsintown-scraper",
+      "budget": "$8.00",
+      "searches": [
+        "tribute bands Germany",
+        "cover bands Europe"
+      ]
+    }
+  },
+  "success_metrics": {
+    "minimum_viable": "75 new verified venues/festivals",
+    "target_goal": "150+ new entries", 
+    "stretch_goal": "200+ entries to exceed 300 total"
+  },
+  "data_quality": {
+    "required_fields": ["name", "location", "contact", "estimated_budget"],
+    "validation_steps": [
+      "Website verification via RAG browser",
+      "Duplicate detection against existing 105+16=121 entries",
+      "Budget estimation based on venue size/type"
+    ]
+  },
+  "fallback_strategy": {
+    "if_budget_exceeded": "Use free Google search + manual verification",
+    "if_actors_fail": "Switch to manual social media research",
+    "if_results_insufficient": "Extend search to UK and France markets"
+  }
+}
